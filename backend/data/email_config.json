@@ -1,0 +1,17 @@
+{
+  "recipients": [
+    "ops@plant.com",
+    "engineer@plant.com"
+  ],
+  "alarmOn": true,
+  "dailyOn": true,
+  "dailyTime": "08:00",
+  "commOn": true,
+  "calibOn": true,
+  "smtp": "smtp.gmail.com",
+  "port": 587,
+  "from": "flowvision@plant.com",
+  "username": "flowvision@plant.com",
+  "password": "",
+  "encryption": "TLS/STARTTLS"
+}

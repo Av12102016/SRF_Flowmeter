@@ -1,0 +1,8102 @@
+[
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-15",
+    "todayNet": 65.95,
+    "yesterdayNet": 78.13,
+    "consumption": -12.18,
+    "fwdAvg": 70.46,
+    "revAvg": -4.52,
+    "cumEnd": 45033
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-16",
+    "todayNet": 68.18,
+    "yesterdayNet": 65.95,
+    "consumption": 2.23,
+    "fwdAvg": 68.18,
+    "revAvg": 0,
+    "cumEnd": 45067.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-17",
+    "todayNet": 88.26,
+    "yesterdayNet": 68.18,
+    "consumption": 20.08,
+    "fwdAvg": 88.26,
+    "revAvg": 0,
+    "cumEnd": 45111.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-18",
+    "todayNet": 80.59,
+    "yesterdayNet": 88.26,
+    "consumption": -7.67,
+    "fwdAvg": 80.59,
+    "revAvg": 0,
+    "cumEnd": 45151.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-19",
+    "todayNet": 75.34,
+    "yesterdayNet": 80.59,
+    "consumption": -5.25,
+    "fwdAvg": 75.34,
+    "revAvg": 0,
+    "cumEnd": 45189.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-20",
+    "todayNet": 81.6,
+    "yesterdayNet": 75.34,
+    "consumption": 6.26,
+    "fwdAvg": 81.6,
+    "revAvg": 0,
+    "cumEnd": 45230
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-21",
+    "todayNet": 88.42,
+    "yesterdayNet": 81.6,
+    "consumption": 6.82,
+    "fwdAvg": 89.07,
+    "revAvg": -0.65,
+    "cumEnd": 45274.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-22",
+    "todayNet": 91.15,
+    "yesterdayNet": 88.42,
+    "consumption": 2.73,
+    "fwdAvg": 91.15,
+    "revAvg": 0,
+    "cumEnd": 45319.7
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-23",
+    "todayNet": 74.27,
+    "yesterdayNet": 91.15,
+    "consumption": -16.88,
+    "fwdAvg": 74.27,
+    "revAvg": 0,
+    "cumEnd": 45356.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-24",
+    "todayNet": 86.5,
+    "yesterdayNet": 74.27,
+    "consumption": 12.23,
+    "fwdAvg": 86.5,
+    "revAvg": 0,
+    "cumEnd": 45400.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-25",
+    "todayNet": 69.38,
+    "yesterdayNet": 86.5,
+    "consumption": -17.12,
+    "fwdAvg": 69.38,
+    "revAvg": 0,
+    "cumEnd": 45434.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-26",
+    "todayNet": 84.04,
+    "yesterdayNet": 69.38,
+    "consumption": 14.66,
+    "fwdAvg": 84.04,
+    "revAvg": 0,
+    "cumEnd": 45476.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-27",
+    "todayNet": 81.7,
+    "yesterdayNet": 84.04,
+    "consumption": -2.34,
+    "fwdAvg": 81.7,
+    "revAvg": 0,
+    "cumEnd": 45517.7
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-02-28",
+    "todayNet": 64.42,
+    "yesterdayNet": 81.7,
+    "consumption": -17.28,
+    "fwdAvg": 67.09,
+    "revAvg": -2.67,
+    "cumEnd": 45549.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-01",
+    "todayNet": 89.03,
+    "yesterdayNet": 64.42,
+    "consumption": 24.61,
+    "fwdAvg": 89.03,
+    "revAvg": 0,
+    "cumEnd": 45594.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-02",
+    "todayNet": 89.44,
+    "yesterdayNet": 89.03,
+    "consumption": 0.41,
+    "fwdAvg": 89.44,
+    "revAvg": 0,
+    "cumEnd": 45639.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-03",
+    "todayNet": 83.8,
+    "yesterdayNet": 89.44,
+    "consumption": -5.64,
+    "fwdAvg": 83.81,
+    "revAvg": 0,
+    "cumEnd": 45681
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-04",
+    "todayNet": 80.49,
+    "yesterdayNet": 83.8,
+    "consumption": -3.31,
+    "fwdAvg": 80.49,
+    "revAvg": 0,
+    "cumEnd": 45721.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-05",
+    "todayNet": 71.98,
+    "yesterdayNet": 80.49,
+    "consumption": -8.51,
+    "fwdAvg": 71.98,
+    "revAvg": 0,
+    "cumEnd": 45757.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-06",
+    "todayNet": 91.18,
+    "yesterdayNet": 71.98,
+    "consumption": 19.2,
+    "fwdAvg": 91.18,
+    "revAvg": 0,
+    "cumEnd": 45802.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-07",
+    "todayNet": 76.67,
+    "yesterdayNet": 91.18,
+    "consumption": -14.51,
+    "fwdAvg": 76.67,
+    "revAvg": 0,
+    "cumEnd": 45841.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-08",
+    "todayNet": 82.46,
+    "yesterdayNet": 76.67,
+    "consumption": 5.79,
+    "fwdAvg": 83.24,
+    "revAvg": -0.78,
+    "cumEnd": 45882.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-09",
+    "todayNet": 79.53,
+    "yesterdayNet": 82.46,
+    "consumption": -2.93,
+    "fwdAvg": 79.53,
+    "revAvg": 0,
+    "cumEnd": 45922.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-10",
+    "todayNet": 73.2,
+    "yesterdayNet": 79.53,
+    "consumption": -6.33,
+    "fwdAvg": 73.2,
+    "revAvg": 0,
+    "cumEnd": 45958.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-11",
+    "todayNet": 85.12,
+    "yesterdayNet": 73.2,
+    "consumption": 11.92,
+    "fwdAvg": 86.94,
+    "revAvg": -1.82,
+    "cumEnd": 46001.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-12",
+    "todayNet": 73.98,
+    "yesterdayNet": 85.12,
+    "consumption": -11.14,
+    "fwdAvg": 73.98,
+    "revAvg": 0,
+    "cumEnd": 46038.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-13",
+    "todayNet": 85.82,
+    "yesterdayNet": 73.98,
+    "consumption": 11.84,
+    "fwdAvg": 85.82,
+    "revAvg": 0,
+    "cumEnd": 46081.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-14",
+    "todayNet": 84.75,
+    "yesterdayNet": 85.82,
+    "consumption": -1.07,
+    "fwdAvg": 84.75,
+    "revAvg": 0,
+    "cumEnd": 46123.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-15",
+    "todayNet": 81.98,
+    "yesterdayNet": 84.75,
+    "consumption": -2.77,
+    "fwdAvg": 81.98,
+    "revAvg": 0,
+    "cumEnd": 46164.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-16",
+    "todayNet": 80.45,
+    "yesterdayNet": 81.98,
+    "consumption": -1.53,
+    "fwdAvg": 80.45,
+    "revAvg": 0,
+    "cumEnd": 46204.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-17",
+    "todayNet": 85.9,
+    "yesterdayNet": 80.45,
+    "consumption": 5.45,
+    "fwdAvg": 85.9,
+    "revAvg": 0,
+    "cumEnd": 46247.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-18",
+    "todayNet": 80.07,
+    "yesterdayNet": 85.9,
+    "consumption": -5.83,
+    "fwdAvg": 80.07,
+    "revAvg": 0,
+    "cumEnd": 46287.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-19",
+    "todayNet": 91.05,
+    "yesterdayNet": 80.07,
+    "consumption": 10.98,
+    "fwdAvg": 91.05,
+    "revAvg": 0,
+    "cumEnd": 46333.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-20",
+    "todayNet": 69.68,
+    "yesterdayNet": 91.05,
+    "consumption": -21.37,
+    "fwdAvg": 73.08,
+    "revAvg": -3.4,
+    "cumEnd": 46368.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-21",
+    "todayNet": 90.8,
+    "yesterdayNet": 69.68,
+    "consumption": 21.12,
+    "fwdAvg": 90.8,
+    "revAvg": 0,
+    "cumEnd": 46413.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-22",
+    "todayNet": 74.52,
+    "yesterdayNet": 90.8,
+    "consumption": -16.28,
+    "fwdAvg": 78.72,
+    "revAvg": -4.2,
+    "cumEnd": 46450.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-23",
+    "todayNet": 84.71,
+    "yesterdayNet": 74.52,
+    "consumption": 10.19,
+    "fwdAvg": 84.71,
+    "revAvg": 0,
+    "cumEnd": 46493.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-24",
+    "todayNet": 81.91,
+    "yesterdayNet": 84.71,
+    "consumption": -2.8,
+    "fwdAvg": 81.91,
+    "revAvg": 0,
+    "cumEnd": 46534.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-25",
+    "todayNet": 85.95,
+    "yesterdayNet": 81.91,
+    "consumption": 4.04,
+    "fwdAvg": 88.55,
+    "revAvg": -2.6,
+    "cumEnd": 46577.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-26",
+    "todayNet": 70.02,
+    "yesterdayNet": 85.95,
+    "consumption": -15.93,
+    "fwdAvg": 70.02,
+    "revAvg": 0,
+    "cumEnd": 46612.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-27",
+    "todayNet": 90.02,
+    "yesterdayNet": 70.02,
+    "consumption": 20,
+    "fwdAvg": 90.02,
+    "revAvg": 0,
+    "cumEnd": 46657.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-28",
+    "todayNet": 76.57,
+    "yesterdayNet": 90.02,
+    "consumption": -13.45,
+    "fwdAvg": 76.57,
+    "revAvg": 0,
+    "cumEnd": 46695.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-29",
+    "todayNet": 83.56,
+    "yesterdayNet": 76.57,
+    "consumption": 6.99,
+    "fwdAvg": 83.56,
+    "revAvg": 0,
+    "cumEnd": 46737.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-30",
+    "todayNet": 75.18,
+    "yesterdayNet": 83.56,
+    "consumption": -8.38,
+    "fwdAvg": 75.18,
+    "revAvg": 0,
+    "cumEnd": 46774.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-03-31",
+    "todayNet": 85.43,
+    "yesterdayNet": 75.18,
+    "consumption": 10.25,
+    "fwdAvg": 85.43,
+    "revAvg": 0,
+    "cumEnd": 46817.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-01",
+    "todayNet": 75.87,
+    "yesterdayNet": 85.43,
+    "consumption": -9.56,
+    "fwdAvg": 75.87,
+    "revAvg": 0,
+    "cumEnd": 46855.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-02",
+    "todayNet": 79.44,
+    "yesterdayNet": 75.87,
+    "consumption": 3.57,
+    "fwdAvg": 79.44,
+    "revAvg": 0,
+    "cumEnd": 46895.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-03",
+    "todayNet": 79.54,
+    "yesterdayNet": 79.44,
+    "consumption": 0.1,
+    "fwdAvg": 79.54,
+    "revAvg": 0,
+    "cumEnd": 46934.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-04",
+    "todayNet": 78.62,
+    "yesterdayNet": 79.54,
+    "consumption": -0.92,
+    "fwdAvg": 78.62,
+    "revAvg": 0,
+    "cumEnd": 46974.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-05",
+    "todayNet": 85.25,
+    "yesterdayNet": 78.62,
+    "consumption": 6.63,
+    "fwdAvg": 85.25,
+    "revAvg": 0,
+    "cumEnd": 47016.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-06",
+    "todayNet": 68.15,
+    "yesterdayNet": 85.25,
+    "consumption": -17.1,
+    "fwdAvg": 68.15,
+    "revAvg": 0,
+    "cumEnd": 47051
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-07",
+    "todayNet": 67.09,
+    "yesterdayNet": 68.15,
+    "consumption": -1.06,
+    "fwdAvg": 67.09,
+    "revAvg": 0,
+    "cumEnd": 47084.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-08",
+    "todayNet": 86.9,
+    "yesterdayNet": 67.09,
+    "consumption": 19.81,
+    "fwdAvg": 86.9,
+    "revAvg": 0,
+    "cumEnd": 47128
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-09",
+    "todayNet": 78.89,
+    "yesterdayNet": 86.9,
+    "consumption": -8.01,
+    "fwdAvg": 78.89,
+    "revAvg": 0,
+    "cumEnd": 47167.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-10",
+    "todayNet": 67.17,
+    "yesterdayNet": 78.89,
+    "consumption": -11.72,
+    "fwdAvg": 67.17,
+    "revAvg": 0,
+    "cumEnd": 47201
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-11",
+    "todayNet": 70.12,
+    "yesterdayNet": 67.17,
+    "consumption": 2.95,
+    "fwdAvg": 70.12,
+    "revAvg": 0,
+    "cumEnd": 47236
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-12",
+    "todayNet": 89.69,
+    "yesterdayNet": 70.12,
+    "consumption": 19.57,
+    "fwdAvg": 89.69,
+    "revAvg": 0,
+    "cumEnd": 47280.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-13",
+    "todayNet": 81.41,
+    "yesterdayNet": 89.69,
+    "consumption": -8.28,
+    "fwdAvg": 81.41,
+    "revAvg": 0,
+    "cumEnd": 47321.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-14",
+    "todayNet": 81.88,
+    "yesterdayNet": 81.41,
+    "consumption": 0.47,
+    "fwdAvg": 81.88,
+    "revAvg": 0,
+    "cumEnd": 47362.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-15",
+    "todayNet": 68.43,
+    "yesterdayNet": 81.88,
+    "consumption": -13.45,
+    "fwdAvg": 68.43,
+    "revAvg": 0,
+    "cumEnd": 47396.7
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-16",
+    "todayNet": 74.76,
+    "yesterdayNet": 68.43,
+    "consumption": 6.33,
+    "fwdAvg": 74.76,
+    "revAvg": 0,
+    "cumEnd": 47434.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-17",
+    "todayNet": 90.88,
+    "yesterdayNet": 74.76,
+    "consumption": 16.12,
+    "fwdAvg": 90.88,
+    "revAvg": 0,
+    "cumEnd": 47479.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-18",
+    "todayNet": 86.03,
+    "yesterdayNet": 90.88,
+    "consumption": -4.85,
+    "fwdAvg": 86.03,
+    "revAvg": 0,
+    "cumEnd": 47522.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-19",
+    "todayNet": 90.16,
+    "yesterdayNet": 86.03,
+    "consumption": 4.13,
+    "fwdAvg": 90.16,
+    "revAvg": 0,
+    "cumEnd": 47567.7
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-20",
+    "todayNet": 73.69,
+    "yesterdayNet": 90.16,
+    "consumption": -16.47,
+    "fwdAvg": 76.73,
+    "revAvg": -3.04,
+    "cumEnd": 47604.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-21",
+    "todayNet": 76.26,
+    "yesterdayNet": 73.69,
+    "consumption": 2.57,
+    "fwdAvg": 76.26,
+    "revAvg": 0,
+    "cumEnd": 47642.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-22",
+    "todayNet": 70.01,
+    "yesterdayNet": 76.26,
+    "consumption": -6.25,
+    "fwdAvg": 73.77,
+    "revAvg": -3.76,
+    "cumEnd": 47677.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-23",
+    "todayNet": 82.77,
+    "yesterdayNet": 70.01,
+    "consumption": 12.76,
+    "fwdAvg": 82.77,
+    "revAvg": 0,
+    "cumEnd": 47719
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-24",
+    "todayNet": 75.21,
+    "yesterdayNet": 82.77,
+    "consumption": -7.56,
+    "fwdAvg": 75.21,
+    "revAvg": 0,
+    "cumEnd": 47756.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-25",
+    "todayNet": 80.76,
+    "yesterdayNet": 75.21,
+    "consumption": 5.55,
+    "fwdAvg": 80.76,
+    "revAvg": 0,
+    "cumEnd": 47797
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-26",
+    "todayNet": 81.94,
+    "yesterdayNet": 80.76,
+    "consumption": 1.18,
+    "fwdAvg": 81.94,
+    "revAvg": 0,
+    "cumEnd": 47838
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-27",
+    "todayNet": 87.21,
+    "yesterdayNet": 81.94,
+    "consumption": 5.27,
+    "fwdAvg": 87.21,
+    "revAvg": 0,
+    "cumEnd": 47881.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-28",
+    "todayNet": 87.17,
+    "yesterdayNet": 87.21,
+    "consumption": -0.04,
+    "fwdAvg": 87.17,
+    "revAvg": 0,
+    "cumEnd": 47925.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-29",
+    "todayNet": 70.26,
+    "yesterdayNet": 87.17,
+    "consumption": -16.91,
+    "fwdAvg": 70.26,
+    "revAvg": 0,
+    "cumEnd": 47960.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-04-30",
+    "todayNet": 64.43,
+    "yesterdayNet": 70.26,
+    "consumption": -5.83,
+    "fwdAvg": 67.07,
+    "revAvg": -2.64,
+    "cumEnd": 47992.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-01",
+    "todayNet": 88.04,
+    "yesterdayNet": 64.43,
+    "consumption": 23.61,
+    "fwdAvg": 88.04,
+    "revAvg": 0,
+    "cumEnd": 48036.5
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-02",
+    "todayNet": 72.7,
+    "yesterdayNet": 88.04,
+    "consumption": -15.34,
+    "fwdAvg": 72.7,
+    "revAvg": 0,
+    "cumEnd": 48072.9
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-03",
+    "todayNet": 72.55,
+    "yesterdayNet": 72.7,
+    "consumption": -0.15,
+    "fwdAvg": 72.55,
+    "revAvg": 0,
+    "cumEnd": 48109.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-04",
+    "todayNet": 74.56,
+    "yesterdayNet": 72.55,
+    "consumption": 2.01,
+    "fwdAvg": 76.12,
+    "revAvg": -1.55,
+    "cumEnd": 48146.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-05",
+    "todayNet": 71.5,
+    "yesterdayNet": 74.56,
+    "consumption": -3.06,
+    "fwdAvg": 72.76,
+    "revAvg": -1.26,
+    "cumEnd": 48182.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-06",
+    "todayNet": 72.14,
+    "yesterdayNet": 71.5,
+    "consumption": 0.64,
+    "fwdAvg": 72.14,
+    "revAvg": 0,
+    "cumEnd": 48218.3
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-07",
+    "todayNet": 82.67,
+    "yesterdayNet": 72.14,
+    "consumption": 10.53,
+    "fwdAvg": 82.67,
+    "revAvg": 0,
+    "cumEnd": 48259.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-08",
+    "todayNet": 85.09,
+    "yesterdayNet": 82.67,
+    "consumption": 2.42,
+    "fwdAvg": 85.09,
+    "revAvg": 0,
+    "cumEnd": 48302.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-09",
+    "todayNet": 74.07,
+    "yesterdayNet": 85.09,
+    "consumption": -11.02,
+    "fwdAvg": 76.04,
+    "revAvg": -1.98,
+    "cumEnd": 48339.2
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-10",
+    "todayNet": 88.43,
+    "yesterdayNet": 74.07,
+    "consumption": 14.36,
+    "fwdAvg": 88.43,
+    "revAvg": 0,
+    "cumEnd": 48383.4
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-11",
+    "todayNet": 88.79,
+    "yesterdayNet": 88.43,
+    "consumption": 0.36,
+    "fwdAvg": 88.79,
+    "revAvg": 0,
+    "cumEnd": 48427.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-12",
+    "todayNet": 82.11,
+    "yesterdayNet": 88.79,
+    "consumption": -6.68,
+    "fwdAvg": 82.11,
+    "revAvg": 0,
+    "cumEnd": 48468.8
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-13",
+    "todayNet": 76.44,
+    "yesterdayNet": 82.11,
+    "consumption": -5.67,
+    "fwdAvg": 76.44,
+    "revAvg": 0,
+    "cumEnd": 48507.1
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-14",
+    "todayNet": 89.11,
+    "yesterdayNet": 76.44,
+    "consumption": 12.67,
+    "fwdAvg": 89.11,
+    "revAvg": 0,
+    "cumEnd": 48551.6
+  },
+  {
+    "meterId": "FM-01",
+    "date": "2026-05-15",
+    "todayNet": 87.16,
+    "yesterdayNet": 89.11,
+    "consumption": -1.95,
+    "fwdAvg": 87.84,
+    "revAvg": -0.68,
+    "cumEnd": 48595.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-15",
+    "todayNet": 88.96,
+    "yesterdayNet": 83.27,
+    "consumption": 5.69,
+    "fwdAvg": 88.96,
+    "revAvg": 0,
+    "cumEnd": 49844.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-16",
+    "todayNet": 78.43,
+    "yesterdayNet": 88.96,
+    "consumption": -10.53,
+    "fwdAvg": 78.43,
+    "revAvg": 0,
+    "cumEnd": 49883.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-17",
+    "todayNet": 90.82,
+    "yesterdayNet": 78.43,
+    "consumption": 12.39,
+    "fwdAvg": 92.44,
+    "revAvg": -1.62,
+    "cumEnd": 49929.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-18",
+    "todayNet": 87.61,
+    "yesterdayNet": 90.82,
+    "consumption": -3.21,
+    "fwdAvg": 87.61,
+    "revAvg": 0,
+    "cumEnd": 49972.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-19",
+    "todayNet": 96.46,
+    "yesterdayNet": 87.61,
+    "consumption": 8.85,
+    "fwdAvg": 96.46,
+    "revAvg": 0,
+    "cumEnd": 50021.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-20",
+    "todayNet": 72.43,
+    "yesterdayNet": 96.46,
+    "consumption": -24.03,
+    "fwdAvg": 76.94,
+    "revAvg": -4.51,
+    "cumEnd": 50057.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-21",
+    "todayNet": 90.14,
+    "yesterdayNet": 72.43,
+    "consumption": 17.71,
+    "fwdAvg": 90.14,
+    "revAvg": 0,
+    "cumEnd": 50102.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-22",
+    "todayNet": 75.77,
+    "yesterdayNet": 90.14,
+    "consumption": -14.37,
+    "fwdAvg": 75.77,
+    "revAvg": 0,
+    "cumEnd": 50140.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-23",
+    "todayNet": 84.5,
+    "yesterdayNet": 75.77,
+    "consumption": 8.73,
+    "fwdAvg": 84.5,
+    "revAvg": 0,
+    "cumEnd": 50182.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-24",
+    "todayNet": 90.18,
+    "yesterdayNet": 84.5,
+    "consumption": 5.68,
+    "fwdAvg": 90.18,
+    "revAvg": 0,
+    "cumEnd": 50227.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-25",
+    "todayNet": 80.73,
+    "yesterdayNet": 90.18,
+    "consumption": -9.45,
+    "fwdAvg": 80.73,
+    "revAvg": 0,
+    "cumEnd": 50268
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-26",
+    "todayNet": 71.1,
+    "yesterdayNet": 80.73,
+    "consumption": -9.63,
+    "fwdAvg": 75.39,
+    "revAvg": -4.3,
+    "cumEnd": 50303.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-27",
+    "todayNet": 96.19,
+    "yesterdayNet": 71.1,
+    "consumption": 25.09,
+    "fwdAvg": 96.19,
+    "revAvg": 0,
+    "cumEnd": 50351.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-02-28",
+    "todayNet": 88.21,
+    "yesterdayNet": 96.19,
+    "consumption": -7.98,
+    "fwdAvg": 88.21,
+    "revAvg": 0,
+    "cumEnd": 50395.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-01",
+    "todayNet": 96.48,
+    "yesterdayNet": 88.21,
+    "consumption": 8.27,
+    "fwdAvg": 96.48,
+    "revAvg": 0,
+    "cumEnd": 50444
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-02",
+    "todayNet": 90.96,
+    "yesterdayNet": 96.48,
+    "consumption": -5.52,
+    "fwdAvg": 90.96,
+    "revAvg": 0,
+    "cumEnd": 50489.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-03",
+    "todayNet": 85.21,
+    "yesterdayNet": 90.96,
+    "consumption": -5.75,
+    "fwdAvg": 85.21,
+    "revAvg": 0,
+    "cumEnd": 50532.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-04",
+    "todayNet": 85.57,
+    "yesterdayNet": 85.21,
+    "consumption": 0.36,
+    "fwdAvg": 85.57,
+    "revAvg": 0,
+    "cumEnd": 50574.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-05",
+    "todayNet": 81.48,
+    "yesterdayNet": 85.57,
+    "consumption": -4.09,
+    "fwdAvg": 81.48,
+    "revAvg": 0,
+    "cumEnd": 50615.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-06",
+    "todayNet": 92.47,
+    "yesterdayNet": 81.48,
+    "consumption": 10.99,
+    "fwdAvg": 92.47,
+    "revAvg": 0,
+    "cumEnd": 50661.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-07",
+    "todayNet": 76.68,
+    "yesterdayNet": 92.47,
+    "consumption": -15.79,
+    "fwdAvg": 76.68,
+    "revAvg": 0,
+    "cumEnd": 50700.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-08",
+    "todayNet": 91.39,
+    "yesterdayNet": 76.68,
+    "consumption": 14.71,
+    "fwdAvg": 91.39,
+    "revAvg": 0,
+    "cumEnd": 50745.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-09",
+    "todayNet": 88.49,
+    "yesterdayNet": 91.39,
+    "consumption": -2.9,
+    "fwdAvg": 89.22,
+    "revAvg": -0.73,
+    "cumEnd": 50790.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-10",
+    "todayNet": 85.45,
+    "yesterdayNet": 88.49,
+    "consumption": -3.04,
+    "fwdAvg": 85.45,
+    "revAvg": 0,
+    "cumEnd": 50832.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-11",
+    "todayNet": 76.63,
+    "yesterdayNet": 85.45,
+    "consumption": -8.82,
+    "fwdAvg": 81.47,
+    "revAvg": -4.84,
+    "cumEnd": 50871.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-12",
+    "todayNet": 90.6,
+    "yesterdayNet": 76.63,
+    "consumption": 13.97,
+    "fwdAvg": 90.6,
+    "revAvg": 0,
+    "cumEnd": 50916.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-13",
+    "todayNet": 80.42,
+    "yesterdayNet": 90.6,
+    "consumption": -10.18,
+    "fwdAvg": 80.42,
+    "revAvg": 0,
+    "cumEnd": 50956.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-14",
+    "todayNet": 88.85,
+    "yesterdayNet": 80.42,
+    "consumption": 8.43,
+    "fwdAvg": 93.66,
+    "revAvg": -4.82,
+    "cumEnd": 51001.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-15",
+    "todayNet": 72.54,
+    "yesterdayNet": 88.85,
+    "consumption": -16.31,
+    "fwdAvg": 72.54,
+    "revAvg": 0,
+    "cumEnd": 51037.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-16",
+    "todayNet": 92.1,
+    "yesterdayNet": 72.54,
+    "consumption": 19.56,
+    "fwdAvg": 92.1,
+    "revAvg": 0,
+    "cumEnd": 51083.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-17",
+    "todayNet": 87.51,
+    "yesterdayNet": 92.1,
+    "consumption": -4.59,
+    "fwdAvg": 87.51,
+    "revAvg": 0,
+    "cumEnd": 51127.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-18",
+    "todayNet": 83.93,
+    "yesterdayNet": 87.51,
+    "consumption": -3.58,
+    "fwdAvg": 83.93,
+    "revAvg": 0,
+    "cumEnd": 51169.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-19",
+    "todayNet": 80.92,
+    "yesterdayNet": 83.93,
+    "consumption": -3.01,
+    "fwdAvg": 80.92,
+    "revAvg": 0,
+    "cumEnd": 51209.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-20",
+    "todayNet": 79.94,
+    "yesterdayNet": 80.92,
+    "consumption": -0.98,
+    "fwdAvg": 81.92,
+    "revAvg": -1.98,
+    "cumEnd": 51249.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-21",
+    "todayNet": 82.8,
+    "yesterdayNet": 79.94,
+    "consumption": 2.86,
+    "fwdAvg": 82.8,
+    "revAvg": 0,
+    "cumEnd": 51291
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-22",
+    "todayNet": 77.02,
+    "yesterdayNet": 82.8,
+    "consumption": -5.78,
+    "fwdAvg": 77.02,
+    "revAvg": 0,
+    "cumEnd": 51329.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-23",
+    "todayNet": 78.82,
+    "yesterdayNet": 77.02,
+    "consumption": 1.8,
+    "fwdAvg": 78.82,
+    "revAvg": 0,
+    "cumEnd": 51368.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-24",
+    "todayNet": 76.58,
+    "yesterdayNet": 78.82,
+    "consumption": -2.24,
+    "fwdAvg": 76.58,
+    "revAvg": 0,
+    "cumEnd": 51407.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-25",
+    "todayNet": 85.7,
+    "yesterdayNet": 76.58,
+    "consumption": 9.12,
+    "fwdAvg": 85.7,
+    "revAvg": 0,
+    "cumEnd": 51450
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-26",
+    "todayNet": 94.01,
+    "yesterdayNet": 85.7,
+    "consumption": 8.31,
+    "fwdAvg": 94.01,
+    "revAvg": 0,
+    "cumEnd": 51497
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-27",
+    "todayNet": 79.26,
+    "yesterdayNet": 94.01,
+    "consumption": -14.75,
+    "fwdAvg": 79.26,
+    "revAvg": 0,
+    "cumEnd": 51536.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-28",
+    "todayNet": 77.55,
+    "yesterdayNet": 79.26,
+    "consumption": -1.71,
+    "fwdAvg": 77.55,
+    "revAvg": 0,
+    "cumEnd": 51575.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-29",
+    "todayNet": 88.6,
+    "yesterdayNet": 77.55,
+    "consumption": 11.05,
+    "fwdAvg": 88.6,
+    "revAvg": 0,
+    "cumEnd": 51619.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-30",
+    "todayNet": 82.49,
+    "yesterdayNet": 88.6,
+    "consumption": -6.11,
+    "fwdAvg": 82.49,
+    "revAvg": 0,
+    "cumEnd": 51661
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-03-31",
+    "todayNet": 92.86,
+    "yesterdayNet": 82.49,
+    "consumption": 10.37,
+    "fwdAvg": 92.86,
+    "revAvg": 0,
+    "cumEnd": 51707.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-01",
+    "todayNet": 91.03,
+    "yesterdayNet": 92.86,
+    "consumption": -1.83,
+    "fwdAvg": 93.23,
+    "revAvg": -2.2,
+    "cumEnd": 51752.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-02",
+    "todayNet": 96.82,
+    "yesterdayNet": 91.03,
+    "consumption": 5.79,
+    "fwdAvg": 96.82,
+    "revAvg": 0,
+    "cumEnd": 51801.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-03",
+    "todayNet": 83.08,
+    "yesterdayNet": 96.82,
+    "consumption": -13.74,
+    "fwdAvg": 83.08,
+    "revAvg": 0,
+    "cumEnd": 51842.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-04",
+    "todayNet": 86.9,
+    "yesterdayNet": 83.08,
+    "consumption": 3.82,
+    "fwdAvg": 90.92,
+    "revAvg": -4.02,
+    "cumEnd": 51886.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-05",
+    "todayNet": 96.24,
+    "yesterdayNet": 86.9,
+    "consumption": 9.34,
+    "fwdAvg": 96.24,
+    "revAvg": 0,
+    "cumEnd": 51934.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-06",
+    "todayNet": 73.23,
+    "yesterdayNet": 96.24,
+    "consumption": -23.01,
+    "fwdAvg": 73.23,
+    "revAvg": 0,
+    "cumEnd": 51971.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-07",
+    "todayNet": 75.53,
+    "yesterdayNet": 73.23,
+    "consumption": 2.3,
+    "fwdAvg": 75.53,
+    "revAvg": 0,
+    "cumEnd": 52008.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-08",
+    "todayNet": 78.23,
+    "yesterdayNet": 75.53,
+    "consumption": 2.7,
+    "fwdAvg": 79.76,
+    "revAvg": -1.53,
+    "cumEnd": 52048
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-09",
+    "todayNet": 87.97,
+    "yesterdayNet": 78.23,
+    "consumption": 9.74,
+    "fwdAvg": 87.97,
+    "revAvg": 0,
+    "cumEnd": 52091.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-10",
+    "todayNet": 74.54,
+    "yesterdayNet": 87.97,
+    "consumption": -13.43,
+    "fwdAvg": 74.54,
+    "revAvg": 0,
+    "cumEnd": 52129.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-11",
+    "todayNet": 96.66,
+    "yesterdayNet": 74.54,
+    "consumption": 22.12,
+    "fwdAvg": 96.66,
+    "revAvg": 0,
+    "cumEnd": 52177.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-12",
+    "todayNet": 87.66,
+    "yesterdayNet": 96.66,
+    "consumption": -9,
+    "fwdAvg": 87.66,
+    "revAvg": 0,
+    "cumEnd": 52221.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-13",
+    "todayNet": 78.6,
+    "yesterdayNet": 87.66,
+    "consumption": -9.06,
+    "fwdAvg": 78.6,
+    "revAvg": 0,
+    "cumEnd": 52260.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-14",
+    "todayNet": 82.77,
+    "yesterdayNet": 78.6,
+    "consumption": 4.17,
+    "fwdAvg": 82.77,
+    "revAvg": 0,
+    "cumEnd": 52302.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-15",
+    "todayNet": 92.85,
+    "yesterdayNet": 82.77,
+    "consumption": 10.08,
+    "fwdAvg": 92.85,
+    "revAvg": 0,
+    "cumEnd": 52348.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-16",
+    "todayNet": 85.23,
+    "yesterdayNet": 92.85,
+    "consumption": -7.62,
+    "fwdAvg": 85.23,
+    "revAvg": 0,
+    "cumEnd": 52391.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-17",
+    "todayNet": 73.49,
+    "yesterdayNet": 85.23,
+    "consumption": -11.74,
+    "fwdAvg": 73.49,
+    "revAvg": 0,
+    "cumEnd": 52427.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-18",
+    "todayNet": 94.17,
+    "yesterdayNet": 73.49,
+    "consumption": 20.68,
+    "fwdAvg": 94.17,
+    "revAvg": 0,
+    "cumEnd": 52474.9
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-19",
+    "todayNet": 72.57,
+    "yesterdayNet": 94.17,
+    "consumption": -21.6,
+    "fwdAvg": 72.57,
+    "revAvg": 0,
+    "cumEnd": 52511.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-20",
+    "todayNet": 95.62,
+    "yesterdayNet": 72.57,
+    "consumption": 23.05,
+    "fwdAvg": 95.62,
+    "revAvg": 0,
+    "cumEnd": 52559
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-21",
+    "todayNet": 94.2,
+    "yesterdayNet": 95.62,
+    "consumption": -1.42,
+    "fwdAvg": 94.2,
+    "revAvg": 0,
+    "cumEnd": 52606.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-22",
+    "todayNet": 85.45,
+    "yesterdayNet": 94.2,
+    "consumption": -8.75,
+    "fwdAvg": 85.45,
+    "revAvg": 0,
+    "cumEnd": 52648.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-23",
+    "todayNet": 89.74,
+    "yesterdayNet": 85.45,
+    "consumption": 4.29,
+    "fwdAvg": 89.74,
+    "revAvg": 0,
+    "cumEnd": 52693.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-24",
+    "todayNet": 91.11,
+    "yesterdayNet": 89.74,
+    "consumption": 1.37,
+    "fwdAvg": 91.11,
+    "revAvg": 0,
+    "cumEnd": 52739.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-25",
+    "todayNet": 74.34,
+    "yesterdayNet": 91.11,
+    "consumption": -16.77,
+    "fwdAvg": 74.34,
+    "revAvg": 0,
+    "cumEnd": 52776.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-26",
+    "todayNet": 91.66,
+    "yesterdayNet": 74.34,
+    "consumption": 17.32,
+    "fwdAvg": 91.66,
+    "revAvg": 0,
+    "cumEnd": 52822.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-27",
+    "todayNet": 81.7,
+    "yesterdayNet": 91.66,
+    "consumption": -9.96,
+    "fwdAvg": 81.7,
+    "revAvg": 0,
+    "cumEnd": 52863.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-28",
+    "todayNet": 93.08,
+    "yesterdayNet": 81.7,
+    "consumption": 11.38,
+    "fwdAvg": 96.53,
+    "revAvg": -3.45,
+    "cumEnd": 52909.7
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-29",
+    "todayNet": 84.35,
+    "yesterdayNet": 93.08,
+    "consumption": -8.73,
+    "fwdAvg": 84.35,
+    "revAvg": 0,
+    "cumEnd": 52951.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-04-30",
+    "todayNet": 79.4,
+    "yesterdayNet": 84.35,
+    "consumption": -4.95,
+    "fwdAvg": 79.4,
+    "revAvg": 0,
+    "cumEnd": 52991.5
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-01",
+    "todayNet": 96.51,
+    "yesterdayNet": 79.4,
+    "consumption": 17.11,
+    "fwdAvg": 96.51,
+    "revAvg": 0,
+    "cumEnd": 53039.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-02",
+    "todayNet": 80.08,
+    "yesterdayNet": 96.51,
+    "consumption": -16.43,
+    "fwdAvg": 80.08,
+    "revAvg": 0,
+    "cumEnd": 53079.8
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-03",
+    "todayNet": 89.54,
+    "yesterdayNet": 80.08,
+    "consumption": 9.46,
+    "fwdAvg": 89.89,
+    "revAvg": -0.34,
+    "cumEnd": 53124.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-04",
+    "todayNet": 81.27,
+    "yesterdayNet": 89.54,
+    "consumption": -8.27,
+    "fwdAvg": 84.22,
+    "revAvg": -2.96,
+    "cumEnd": 53165.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-05",
+    "todayNet": 84.35,
+    "yesterdayNet": 81.27,
+    "consumption": 3.08,
+    "fwdAvg": 87.68,
+    "revAvg": -3.33,
+    "cumEnd": 53207.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-06",
+    "todayNet": 87.44,
+    "yesterdayNet": 84.35,
+    "consumption": 3.09,
+    "fwdAvg": 87.44,
+    "revAvg": 0,
+    "cumEnd": 53251.1
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-07",
+    "todayNet": 84.99,
+    "yesterdayNet": 87.44,
+    "consumption": -2.45,
+    "fwdAvg": 84.99,
+    "revAvg": 0,
+    "cumEnd": 53293.6
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-08",
+    "todayNet": 87.49,
+    "yesterdayNet": 84.99,
+    "consumption": 2.5,
+    "fwdAvg": 87.49,
+    "revAvg": 0,
+    "cumEnd": 53337.4
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-09",
+    "todayNet": 77.78,
+    "yesterdayNet": 87.49,
+    "consumption": -9.71,
+    "fwdAvg": 77.78,
+    "revAvg": 0,
+    "cumEnd": 53376.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-10",
+    "todayNet": 80.1,
+    "yesterdayNet": 77.78,
+    "consumption": 2.32,
+    "fwdAvg": 80.1,
+    "revAvg": 0,
+    "cumEnd": 53416.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-11",
+    "todayNet": 89.43,
+    "yesterdayNet": 80.1,
+    "consumption": 9.33,
+    "fwdAvg": 89.43,
+    "revAvg": 0,
+    "cumEnd": 53461
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-12",
+    "todayNet": 80.29,
+    "yesterdayNet": 89.43,
+    "consumption": -9.14,
+    "fwdAvg": 84.59,
+    "revAvg": -4.3,
+    "cumEnd": 53501.2
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-13",
+    "todayNet": 82.29,
+    "yesterdayNet": 80.29,
+    "consumption": 2,
+    "fwdAvg": 86.98,
+    "revAvg": -4.69,
+    "cumEnd": 53542.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-14",
+    "todayNet": 88.07,
+    "yesterdayNet": 82.29,
+    "consumption": 5.78,
+    "fwdAvg": 88.07,
+    "revAvg": 0,
+    "cumEnd": 53586.3
+  },
+  {
+    "meterId": "FM-02",
+    "date": "2026-05-15",
+    "todayNet": 95.68,
+    "yesterdayNet": 88.07,
+    "consumption": 7.61,
+    "fwdAvg": 95.68,
+    "revAvg": 0,
+    "cumEnd": 53634.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-15",
+    "todayNet": 82.97,
+    "yesterdayNet": 89.96,
+    "consumption": -6.99,
+    "fwdAvg": 82.97,
+    "revAvg": 0,
+    "cumEnd": 54641.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-16",
+    "todayNet": 90.87,
+    "yesterdayNet": 82.97,
+    "consumption": 7.9,
+    "fwdAvg": 90.87,
+    "revAvg": 0,
+    "cumEnd": 54686.9
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-17",
+    "todayNet": 81.52,
+    "yesterdayNet": 90.87,
+    "consumption": -9.35,
+    "fwdAvg": 83.29,
+    "revAvg": -1.77,
+    "cumEnd": 54727.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-18",
+    "todayNet": 82.44,
+    "yesterdayNet": 81.52,
+    "consumption": 0.92,
+    "fwdAvg": 82.44,
+    "revAvg": 0,
+    "cumEnd": 54768.9
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-19",
+    "todayNet": 101.33,
+    "yesterdayNet": 82.44,
+    "consumption": 18.89,
+    "fwdAvg": 101.33,
+    "revAvg": 0,
+    "cumEnd": 54819.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-20",
+    "todayNet": 81.03,
+    "yesterdayNet": 101.33,
+    "consumption": -20.3,
+    "fwdAvg": 81.03,
+    "revAvg": 0,
+    "cumEnd": 54860.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-21",
+    "todayNet": 97.99,
+    "yesterdayNet": 81.03,
+    "consumption": 16.96,
+    "fwdAvg": 97.99,
+    "revAvg": 0,
+    "cumEnd": 54909.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-22",
+    "todayNet": 97.15,
+    "yesterdayNet": 97.99,
+    "consumption": -0.84,
+    "fwdAvg": 97.15,
+    "revAvg": 0,
+    "cumEnd": 54957.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-23",
+    "todayNet": 102.74,
+    "yesterdayNet": 97.15,
+    "consumption": 5.59,
+    "fwdAvg": 102.74,
+    "revAvg": 0,
+    "cumEnd": 55009
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-24",
+    "todayNet": 102.63,
+    "yesterdayNet": 102.74,
+    "consumption": -0.11,
+    "fwdAvg": 102.63,
+    "revAvg": 0,
+    "cumEnd": 55060.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-25",
+    "todayNet": 86.4,
+    "yesterdayNet": 102.63,
+    "consumption": -16.23,
+    "fwdAvg": 86.4,
+    "revAvg": 0,
+    "cumEnd": 55103.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-26",
+    "todayNet": 101.71,
+    "yesterdayNet": 86.4,
+    "consumption": 15.31,
+    "fwdAvg": 101.71,
+    "revAvg": 0,
+    "cumEnd": 55154.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-27",
+    "todayNet": 93.81,
+    "yesterdayNet": 101.71,
+    "consumption": -7.9,
+    "fwdAvg": 98.58,
+    "revAvg": -4.77,
+    "cumEnd": 55201.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-02-28",
+    "todayNet": 77.74,
+    "yesterdayNet": 93.81,
+    "consumption": -16.07,
+    "fwdAvg": 79.64,
+    "revAvg": -1.9,
+    "cumEnd": 55240.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-01",
+    "todayNet": 93.85,
+    "yesterdayNet": 77.74,
+    "consumption": 16.11,
+    "fwdAvg": 93.85,
+    "revAvg": 0,
+    "cumEnd": 55287.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-02",
+    "todayNet": 90.58,
+    "yesterdayNet": 93.85,
+    "consumption": -3.27,
+    "fwdAvg": 90.58,
+    "revAvg": 0,
+    "cumEnd": 55332.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-03",
+    "todayNet": 81.45,
+    "yesterdayNet": 90.58,
+    "consumption": -9.13,
+    "fwdAvg": 81.45,
+    "revAvg": 0,
+    "cumEnd": 55373.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-04",
+    "todayNet": 84.63,
+    "yesterdayNet": 81.45,
+    "consumption": 3.18,
+    "fwdAvg": 84.63,
+    "revAvg": 0,
+    "cumEnd": 55415.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-05",
+    "todayNet": 90.65,
+    "yesterdayNet": 84.63,
+    "consumption": 6.02,
+    "fwdAvg": 90.65,
+    "revAvg": 0,
+    "cumEnd": 55460.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-06",
+    "todayNet": 95.11,
+    "yesterdayNet": 90.65,
+    "consumption": 4.46,
+    "fwdAvg": 100.07,
+    "revAvg": -4.97,
+    "cumEnd": 55508.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-07",
+    "todayNet": 93.5,
+    "yesterdayNet": 95.11,
+    "consumption": -1.61,
+    "fwdAvg": 93.5,
+    "revAvg": 0,
+    "cumEnd": 55555.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-08",
+    "todayNet": 98.03,
+    "yesterdayNet": 93.5,
+    "consumption": 4.53,
+    "fwdAvg": 98.03,
+    "revAvg": 0,
+    "cumEnd": 55604.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-09",
+    "todayNet": 84,
+    "yesterdayNet": 98.03,
+    "consumption": -14.03,
+    "fwdAvg": 84,
+    "revAvg": 0,
+    "cumEnd": 55646.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-10",
+    "todayNet": 98.07,
+    "yesterdayNet": 84,
+    "consumption": 14.07,
+    "fwdAvg": 98.07,
+    "revAvg": 0,
+    "cumEnd": 55695.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-11",
+    "todayNet": 83.93,
+    "yesterdayNet": 98.07,
+    "consumption": -14.14,
+    "fwdAvg": 83.93,
+    "revAvg": 0,
+    "cumEnd": 55737.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-12",
+    "todayNet": 96.77,
+    "yesterdayNet": 83.93,
+    "consumption": 12.84,
+    "fwdAvg": 96.77,
+    "revAvg": 0,
+    "cumEnd": 55785.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-13",
+    "todayNet": 87.17,
+    "yesterdayNet": 96.77,
+    "consumption": -9.6,
+    "fwdAvg": 87.17,
+    "revAvg": 0,
+    "cumEnd": 55829
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-14",
+    "todayNet": 93.24,
+    "yesterdayNet": 87.17,
+    "consumption": 6.07,
+    "fwdAvg": 93.24,
+    "revAvg": 0,
+    "cumEnd": 55875.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-15",
+    "todayNet": 78.79,
+    "yesterdayNet": 93.24,
+    "consumption": -14.45,
+    "fwdAvg": 80.87,
+    "revAvg": -2.08,
+    "cumEnd": 55915.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-16",
+    "todayNet": 82.03,
+    "yesterdayNet": 78.79,
+    "consumption": 3.24,
+    "fwdAvg": 82.03,
+    "revAvg": 0,
+    "cumEnd": 55956.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-17",
+    "todayNet": 83.5,
+    "yesterdayNet": 82.03,
+    "consumption": 1.47,
+    "fwdAvg": 83.5,
+    "revAvg": 0,
+    "cumEnd": 55997.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-18",
+    "todayNet": 80.78,
+    "yesterdayNet": 83.5,
+    "consumption": -2.72,
+    "fwdAvg": 80.78,
+    "revAvg": 0,
+    "cumEnd": 56038.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-19",
+    "todayNet": 93.35,
+    "yesterdayNet": 80.78,
+    "consumption": 12.57,
+    "fwdAvg": 93.35,
+    "revAvg": 0,
+    "cumEnd": 56084.9
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-20",
+    "todayNet": 98.14,
+    "yesterdayNet": 93.35,
+    "consumption": 4.79,
+    "fwdAvg": 98.14,
+    "revAvg": 0,
+    "cumEnd": 56134
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-21",
+    "todayNet": 97.94,
+    "yesterdayNet": 98.14,
+    "consumption": -0.2,
+    "fwdAvg": 97.94,
+    "revAvg": 0,
+    "cumEnd": 56182.9
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-22",
+    "todayNet": 97.5,
+    "yesterdayNet": 97.94,
+    "consumption": -0.44,
+    "fwdAvg": 97.5,
+    "revAvg": 0,
+    "cumEnd": 56231.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-23",
+    "todayNet": 98.27,
+    "yesterdayNet": 97.5,
+    "consumption": 0.77,
+    "fwdAvg": 98.27,
+    "revAvg": 0,
+    "cumEnd": 56280.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-24",
+    "todayNet": 100.98,
+    "yesterdayNet": 98.27,
+    "consumption": 2.71,
+    "fwdAvg": 100.98,
+    "revAvg": 0,
+    "cumEnd": 56331.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-25",
+    "todayNet": 92.92,
+    "yesterdayNet": 100.98,
+    "consumption": -8.06,
+    "fwdAvg": 94.76,
+    "revAvg": -1.85,
+    "cumEnd": 56377.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-26",
+    "todayNet": 98.96,
+    "yesterdayNet": 92.92,
+    "consumption": 6.04,
+    "fwdAvg": 98.96,
+    "revAvg": 0,
+    "cumEnd": 56427.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-27",
+    "todayNet": 94.78,
+    "yesterdayNet": 98.96,
+    "consumption": -4.18,
+    "fwdAvg": 97.92,
+    "revAvg": -3.13,
+    "cumEnd": 56474.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-28",
+    "todayNet": 96.66,
+    "yesterdayNet": 94.78,
+    "consumption": 1.88,
+    "fwdAvg": 96.66,
+    "revAvg": 0,
+    "cumEnd": 56523
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-29",
+    "todayNet": 94.06,
+    "yesterdayNet": 96.66,
+    "consumption": -2.6,
+    "fwdAvg": 96.1,
+    "revAvg": -2.04,
+    "cumEnd": 56570
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-30",
+    "todayNet": 97.66,
+    "yesterdayNet": 94.06,
+    "consumption": 3.6,
+    "fwdAvg": 97.66,
+    "revAvg": 0,
+    "cumEnd": 56618.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-03-31",
+    "todayNet": 89.12,
+    "yesterdayNet": 97.66,
+    "consumption": -8.54,
+    "fwdAvg": 89.12,
+    "revAvg": 0,
+    "cumEnd": 56663.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-01",
+    "todayNet": 86.11,
+    "yesterdayNet": 89.12,
+    "consumption": -3.01,
+    "fwdAvg": 86.11,
+    "revAvg": 0,
+    "cumEnd": 56706.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-02",
+    "todayNet": 86.28,
+    "yesterdayNet": 86.11,
+    "consumption": 0.17,
+    "fwdAvg": 86.28,
+    "revAvg": 0,
+    "cumEnd": 56749.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-03",
+    "todayNet": 95.58,
+    "yesterdayNet": 86.28,
+    "consumption": 9.3,
+    "fwdAvg": 95.58,
+    "revAvg": 0,
+    "cumEnd": 56797.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-04",
+    "todayNet": 87.01,
+    "yesterdayNet": 95.58,
+    "consumption": -8.57,
+    "fwdAvg": 87.01,
+    "revAvg": 0,
+    "cumEnd": 56840.9
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-05",
+    "todayNet": 78.84,
+    "yesterdayNet": 87.01,
+    "consumption": -8.17,
+    "fwdAvg": 83.26,
+    "revAvg": -4.42,
+    "cumEnd": 56880.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-06",
+    "todayNet": 102.01,
+    "yesterdayNet": 78.84,
+    "consumption": 23.17,
+    "fwdAvg": 102.01,
+    "revAvg": 0,
+    "cumEnd": 56931.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-07",
+    "todayNet": 80.74,
+    "yesterdayNet": 102.01,
+    "consumption": -21.27,
+    "fwdAvg": 80.74,
+    "revAvg": 0,
+    "cumEnd": 56971.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-08",
+    "todayNet": 78.91,
+    "yesterdayNet": 80.74,
+    "consumption": -1.83,
+    "fwdAvg": 78.91,
+    "revAvg": 0,
+    "cumEnd": 57011.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-09",
+    "todayNet": 89.83,
+    "yesterdayNet": 78.91,
+    "consumption": 10.92,
+    "fwdAvg": 89.83,
+    "revAvg": 0,
+    "cumEnd": 57056
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-10",
+    "todayNet": 93.26,
+    "yesterdayNet": 89.83,
+    "consumption": 3.43,
+    "fwdAvg": 93.26,
+    "revAvg": 0,
+    "cumEnd": 57102.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-11",
+    "todayNet": 93.15,
+    "yesterdayNet": 93.26,
+    "consumption": -0.11,
+    "fwdAvg": 93.15,
+    "revAvg": 0,
+    "cumEnd": 57149.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-12",
+    "todayNet": 101.2,
+    "yesterdayNet": 93.15,
+    "consumption": 8.05,
+    "fwdAvg": 101.2,
+    "revAvg": 0,
+    "cumEnd": 57199.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-13",
+    "todayNet": 97.49,
+    "yesterdayNet": 101.2,
+    "consumption": -3.71,
+    "fwdAvg": 97.49,
+    "revAvg": 0,
+    "cumEnd": 57248.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-14",
+    "todayNet": 79.55,
+    "yesterdayNet": 97.49,
+    "consumption": -17.94,
+    "fwdAvg": 79.55,
+    "revAvg": 0,
+    "cumEnd": 57288.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-15",
+    "todayNet": 103.55,
+    "yesterdayNet": 79.55,
+    "consumption": 24,
+    "fwdAvg": 103.55,
+    "revAvg": 0,
+    "cumEnd": 57340.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-16",
+    "todayNet": 85.26,
+    "yesterdayNet": 103.55,
+    "consumption": -18.29,
+    "fwdAvg": 85.26,
+    "revAvg": 0,
+    "cumEnd": 57382.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-17",
+    "todayNet": 103.59,
+    "yesterdayNet": 85.26,
+    "consumption": 18.33,
+    "fwdAvg": 103.59,
+    "revAvg": 0,
+    "cumEnd": 57434.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-18",
+    "todayNet": 90.58,
+    "yesterdayNet": 103.59,
+    "consumption": -13.01,
+    "fwdAvg": 90.58,
+    "revAvg": 0,
+    "cumEnd": 57479.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-19",
+    "todayNet": 99.65,
+    "yesterdayNet": 90.58,
+    "consumption": 9.07,
+    "fwdAvg": 99.65,
+    "revAvg": 0,
+    "cumEnd": 57529.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-20",
+    "todayNet": 88.07,
+    "yesterdayNet": 99.65,
+    "consumption": -11.58,
+    "fwdAvg": 88.07,
+    "revAvg": 0,
+    "cumEnd": 57573.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-21",
+    "todayNet": 79.58,
+    "yesterdayNet": 88.07,
+    "consumption": -8.49,
+    "fwdAvg": 83.77,
+    "revAvg": -4.19,
+    "cumEnd": 57613.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-22",
+    "todayNet": 90.96,
+    "yesterdayNet": 79.58,
+    "consumption": 11.38,
+    "fwdAvg": 90.96,
+    "revAvg": 0,
+    "cumEnd": 57659
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-23",
+    "todayNet": 94.31,
+    "yesterdayNet": 90.96,
+    "consumption": 3.35,
+    "fwdAvg": 94.31,
+    "revAvg": 0,
+    "cumEnd": 57706.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-24",
+    "todayNet": 83.96,
+    "yesterdayNet": 94.31,
+    "consumption": -10.35,
+    "fwdAvg": 83.96,
+    "revAvg": 0,
+    "cumEnd": 57748.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-25",
+    "todayNet": 86.76,
+    "yesterdayNet": 83.96,
+    "consumption": 2.8,
+    "fwdAvg": 86.76,
+    "revAvg": 0,
+    "cumEnd": 57791.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-26",
+    "todayNet": 95.36,
+    "yesterdayNet": 86.76,
+    "consumption": 8.6,
+    "fwdAvg": 95.36,
+    "revAvg": 0,
+    "cumEnd": 57839.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-27",
+    "todayNet": 94.77,
+    "yesterdayNet": 95.36,
+    "consumption": -0.59,
+    "fwdAvg": 94.77,
+    "revAvg": 0,
+    "cumEnd": 57886.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-28",
+    "todayNet": 93.36,
+    "yesterdayNet": 94.77,
+    "consumption": -1.41,
+    "fwdAvg": 93.36,
+    "revAvg": 0,
+    "cumEnd": 57933.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-29",
+    "todayNet": 86.86,
+    "yesterdayNet": 93.36,
+    "consumption": -6.5,
+    "fwdAvg": 86.86,
+    "revAvg": 0,
+    "cumEnd": 57976.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-04-30",
+    "todayNet": 92.32,
+    "yesterdayNet": 86.86,
+    "consumption": 5.46,
+    "fwdAvg": 92.32,
+    "revAvg": 0,
+    "cumEnd": 58022.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-01",
+    "todayNet": 85.64,
+    "yesterdayNet": 92.32,
+    "consumption": -6.68,
+    "fwdAvg": 90.42,
+    "revAvg": -4.78,
+    "cumEnd": 58065.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-02",
+    "todayNet": 97.49,
+    "yesterdayNet": 85.64,
+    "consumption": 11.85,
+    "fwdAvg": 101.35,
+    "revAvg": -3.86,
+    "cumEnd": 58114.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-03",
+    "todayNet": 92.15,
+    "yesterdayNet": 97.49,
+    "consumption": -5.34,
+    "fwdAvg": 92.15,
+    "revAvg": 0,
+    "cumEnd": 58160.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-04",
+    "todayNet": 80.26,
+    "yesterdayNet": 92.15,
+    "consumption": -11.89,
+    "fwdAvg": 80.26,
+    "revAvg": 0,
+    "cumEnd": 58200.6
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-05",
+    "todayNet": 83.5,
+    "yesterdayNet": 80.26,
+    "consumption": 3.24,
+    "fwdAvg": 83.5,
+    "revAvg": 0,
+    "cumEnd": 58242.3
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-06",
+    "todayNet": 86.73,
+    "yesterdayNet": 83.5,
+    "consumption": 3.23,
+    "fwdAvg": 86.73,
+    "revAvg": 0,
+    "cumEnd": 58285.7
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-07",
+    "todayNet": 98.21,
+    "yesterdayNet": 86.73,
+    "consumption": 11.48,
+    "fwdAvg": 98.21,
+    "revAvg": 0,
+    "cumEnd": 58334.8
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-08",
+    "todayNet": 78.79,
+    "yesterdayNet": 98.21,
+    "consumption": -19.42,
+    "fwdAvg": 82.12,
+    "revAvg": -3.32,
+    "cumEnd": 58374.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-09",
+    "todayNet": 84.58,
+    "yesterdayNet": 78.79,
+    "consumption": 5.79,
+    "fwdAvg": 84.58,
+    "revAvg": 0,
+    "cumEnd": 58416.5
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-10",
+    "todayNet": 85.82,
+    "yesterdayNet": 84.58,
+    "consumption": 1.24,
+    "fwdAvg": 85.82,
+    "revAvg": 0,
+    "cumEnd": 58459.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-11",
+    "todayNet": 100.01,
+    "yesterdayNet": 85.82,
+    "consumption": 14.19,
+    "fwdAvg": 100.01,
+    "revAvg": 0,
+    "cumEnd": 58509.4
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-12",
+    "todayNet": 91.11,
+    "yesterdayNet": 100.01,
+    "consumption": -8.9,
+    "fwdAvg": 91.11,
+    "revAvg": 0,
+    "cumEnd": 58555
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-13",
+    "todayNet": 84.29,
+    "yesterdayNet": 91.11,
+    "consumption": -6.82,
+    "fwdAvg": 84.29,
+    "revAvg": 0,
+    "cumEnd": 58597.1
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-14",
+    "todayNet": 98.25,
+    "yesterdayNet": 84.29,
+    "consumption": 13.96,
+    "fwdAvg": 99.11,
+    "revAvg": -0.86,
+    "cumEnd": 58646.2
+  },
+  {
+    "meterId": "FM-03",
+    "date": "2026-05-15",
+    "todayNet": 87.31,
+    "yesterdayNet": 98.25,
+    "consumption": -10.94,
+    "fwdAvg": 87.31,
+    "revAvg": 0,
+    "cumEnd": 58689.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-15",
+    "todayNet": 100.7,
+    "yesterdayNet": 96,
+    "consumption": 4.7,
+    "fwdAvg": 100.7,
+    "revAvg": 0,
+    "cumEnd": 59450.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-16",
+    "todayNet": 86.59,
+    "yesterdayNet": 100.7,
+    "consumption": -14.11,
+    "fwdAvg": 86.59,
+    "revAvg": 0,
+    "cumEnd": 59493.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-17",
+    "todayNet": 104.51,
+    "yesterdayNet": 86.59,
+    "consumption": 17.92,
+    "fwdAvg": 104.51,
+    "revAvg": 0,
+    "cumEnd": 59545.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-18",
+    "todayNet": 90.7,
+    "yesterdayNet": 104.51,
+    "consumption": -13.81,
+    "fwdAvg": 90.7,
+    "revAvg": 0,
+    "cumEnd": 59591.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-19",
+    "todayNet": 89.11,
+    "yesterdayNet": 90.7,
+    "consumption": -1.59,
+    "fwdAvg": 89.66,
+    "revAvg": -0.54,
+    "cumEnd": 59635.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-20",
+    "todayNet": 108.12,
+    "yesterdayNet": 89.11,
+    "consumption": 19.01,
+    "fwdAvg": 108.12,
+    "revAvg": 0,
+    "cumEnd": 59689.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-21",
+    "todayNet": 106.64,
+    "yesterdayNet": 108.12,
+    "consumption": -1.48,
+    "fwdAvg": 106.64,
+    "revAvg": 0,
+    "cumEnd": 59743.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-22",
+    "todayNet": 106.17,
+    "yesterdayNet": 106.64,
+    "consumption": -0.47,
+    "fwdAvg": 106.17,
+    "revAvg": 0,
+    "cumEnd": 59796.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-23",
+    "todayNet": 90.2,
+    "yesterdayNet": 106.17,
+    "consumption": -15.97,
+    "fwdAvg": 90.2,
+    "revAvg": 0,
+    "cumEnd": 59841.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-24",
+    "todayNet": 92.08,
+    "yesterdayNet": 90.2,
+    "consumption": 1.88,
+    "fwdAvg": 92.23,
+    "revAvg": -0.15,
+    "cumEnd": 59887.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-25",
+    "todayNet": 88.4,
+    "yesterdayNet": 92.08,
+    "consumption": -3.68,
+    "fwdAvg": 92.74,
+    "revAvg": -4.34,
+    "cumEnd": 59931.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-26",
+    "todayNet": 102.17,
+    "yesterdayNet": 88.4,
+    "consumption": 13.77,
+    "fwdAvg": 102.17,
+    "revAvg": 0,
+    "cumEnd": 59982.7
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-27",
+    "todayNet": 105.37,
+    "yesterdayNet": 102.17,
+    "consumption": 3.2,
+    "fwdAvg": 105.37,
+    "revAvg": 0,
+    "cumEnd": 60035.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-02-28",
+    "todayNet": 104.4,
+    "yesterdayNet": 105.37,
+    "consumption": -0.97,
+    "fwdAvg": 105.6,
+    "revAvg": -1.2,
+    "cumEnd": 60087.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-01",
+    "todayNet": 97.71,
+    "yesterdayNet": 104.4,
+    "consumption": -6.69,
+    "fwdAvg": 97.71,
+    "revAvg": 0,
+    "cumEnd": 60136.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-02",
+    "todayNet": 105.34,
+    "yesterdayNet": 97.71,
+    "consumption": 7.63,
+    "fwdAvg": 105.34,
+    "revAvg": 0,
+    "cumEnd": 60189.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-03",
+    "todayNet": 106.69,
+    "yesterdayNet": 105.34,
+    "consumption": 1.35,
+    "fwdAvg": 106.69,
+    "revAvg": 0,
+    "cumEnd": 60242.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-04",
+    "todayNet": 103.9,
+    "yesterdayNet": 106.69,
+    "consumption": -2.79,
+    "fwdAvg": 103.9,
+    "revAvg": 0,
+    "cumEnd": 60294.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-05",
+    "todayNet": 97.08,
+    "yesterdayNet": 103.9,
+    "consumption": -6.82,
+    "fwdAvg": 97.08,
+    "revAvg": 0,
+    "cumEnd": 60342.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-06",
+    "todayNet": 109.11,
+    "yesterdayNet": 97.08,
+    "consumption": 12.03,
+    "fwdAvg": 109.11,
+    "revAvg": 0,
+    "cumEnd": 60397.5
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-07",
+    "todayNet": 103.14,
+    "yesterdayNet": 109.11,
+    "consumption": -5.97,
+    "fwdAvg": 103.14,
+    "revAvg": 0,
+    "cumEnd": 60449.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-08",
+    "todayNet": 94.07,
+    "yesterdayNet": 103.14,
+    "consumption": -9.07,
+    "fwdAvg": 94.07,
+    "revAvg": 0,
+    "cumEnd": 60496.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-09",
+    "todayNet": 88.52,
+    "yesterdayNet": 94.07,
+    "consumption": -5.55,
+    "fwdAvg": 88.52,
+    "revAvg": 0,
+    "cumEnd": 60540.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-10",
+    "todayNet": 107.29,
+    "yesterdayNet": 88.52,
+    "consumption": 18.77,
+    "fwdAvg": 107.29,
+    "revAvg": 0,
+    "cumEnd": 60594
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-11",
+    "todayNet": 96.89,
+    "yesterdayNet": 107.29,
+    "consumption": -10.4,
+    "fwdAvg": 100,
+    "revAvg": -3.12,
+    "cumEnd": 60642.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-12",
+    "todayNet": 86.4,
+    "yesterdayNet": 96.89,
+    "consumption": -10.49,
+    "fwdAvg": 86.4,
+    "revAvg": 0,
+    "cumEnd": 60685.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-13",
+    "todayNet": 101.38,
+    "yesterdayNet": 86.4,
+    "consumption": 14.98,
+    "fwdAvg": 101.38,
+    "revAvg": 0,
+    "cumEnd": 60736.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-14",
+    "todayNet": 89.35,
+    "yesterdayNet": 101.38,
+    "consumption": -12.03,
+    "fwdAvg": 89.35,
+    "revAvg": 0,
+    "cumEnd": 60781
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-15",
+    "todayNet": 96.6,
+    "yesterdayNet": 89.35,
+    "consumption": 7.25,
+    "fwdAvg": 96.6,
+    "revAvg": 0,
+    "cumEnd": 60829.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-16",
+    "todayNet": 88.64,
+    "yesterdayNet": 96.6,
+    "consumption": -7.96,
+    "fwdAvg": 88.64,
+    "revAvg": 0,
+    "cumEnd": 60873.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-17",
+    "todayNet": 107.73,
+    "yesterdayNet": 88.64,
+    "consumption": 19.09,
+    "fwdAvg": 107.73,
+    "revAvg": 0,
+    "cumEnd": 60927.5
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-18",
+    "todayNet": 89.63,
+    "yesterdayNet": 107.73,
+    "consumption": -18.1,
+    "fwdAvg": 89.63,
+    "revAvg": 0,
+    "cumEnd": 60972.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-19",
+    "todayNet": 100.09,
+    "yesterdayNet": 89.63,
+    "consumption": 10.46,
+    "fwdAvg": 100.09,
+    "revAvg": 0,
+    "cumEnd": 61022.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-20",
+    "todayNet": 108.31,
+    "yesterdayNet": 100.09,
+    "consumption": 8.22,
+    "fwdAvg": 108.31,
+    "revAvg": 0,
+    "cumEnd": 61076.5
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-21",
+    "todayNet": 98.91,
+    "yesterdayNet": 108.31,
+    "consumption": -9.4,
+    "fwdAvg": 98.91,
+    "revAvg": 0,
+    "cumEnd": 61126
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-22",
+    "todayNet": 88.37,
+    "yesterdayNet": 98.91,
+    "consumption": -10.54,
+    "fwdAvg": 88.37,
+    "revAvg": 0,
+    "cumEnd": 61170.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-23",
+    "todayNet": 102.8,
+    "yesterdayNet": 88.37,
+    "consumption": 14.43,
+    "fwdAvg": 102.8,
+    "revAvg": 0,
+    "cumEnd": 61221.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-24",
+    "todayNet": 97.65,
+    "yesterdayNet": 102.8,
+    "consumption": -5.15,
+    "fwdAvg": 97.65,
+    "revAvg": 0,
+    "cumEnd": 61270.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-25",
+    "todayNet": 92.14,
+    "yesterdayNet": 97.65,
+    "consumption": -5.51,
+    "fwdAvg": 92.14,
+    "revAvg": 0,
+    "cumEnd": 61316.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-26",
+    "todayNet": 104.49,
+    "yesterdayNet": 92.14,
+    "consumption": 12.35,
+    "fwdAvg": 104.49,
+    "revAvg": 0,
+    "cumEnd": 61368.7
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-27",
+    "todayNet": 86.16,
+    "yesterdayNet": 104.49,
+    "consumption": -18.33,
+    "fwdAvg": 90.46,
+    "revAvg": -4.3,
+    "cumEnd": 61411.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-28",
+    "todayNet": 92,
+    "yesterdayNet": 86.16,
+    "consumption": 5.84,
+    "fwdAvg": 92,
+    "revAvg": 0,
+    "cumEnd": 61457.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-29",
+    "todayNet": 92.52,
+    "yesterdayNet": 92,
+    "consumption": 0.52,
+    "fwdAvg": 92.52,
+    "revAvg": 0,
+    "cumEnd": 61504
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-30",
+    "todayNet": 98.76,
+    "yesterdayNet": 92.52,
+    "consumption": 6.24,
+    "fwdAvg": 98.76,
+    "revAvg": 0,
+    "cumEnd": 61553.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-03-31",
+    "todayNet": 103.4,
+    "yesterdayNet": 98.76,
+    "consumption": 4.64,
+    "fwdAvg": 103.4,
+    "revAvg": 0,
+    "cumEnd": 61605.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-01",
+    "todayNet": 103.86,
+    "yesterdayNet": 103.4,
+    "consumption": 0.46,
+    "fwdAvg": 103.93,
+    "revAvg": -0.07,
+    "cumEnd": 61657
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-02",
+    "todayNet": 93.56,
+    "yesterdayNet": 103.86,
+    "consumption": -10.3,
+    "fwdAvg": 93.56,
+    "revAvg": 0,
+    "cumEnd": 61703.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-03",
+    "todayNet": 95.54,
+    "yesterdayNet": 93.56,
+    "consumption": 1.98,
+    "fwdAvg": 95.54,
+    "revAvg": 0,
+    "cumEnd": 61751.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-04",
+    "todayNet": 94.62,
+    "yesterdayNet": 95.54,
+    "consumption": -0.92,
+    "fwdAvg": 94.62,
+    "revAvg": 0,
+    "cumEnd": 61798.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-05",
+    "todayNet": 102.06,
+    "yesterdayNet": 94.62,
+    "consumption": 7.44,
+    "fwdAvg": 102.06,
+    "revAvg": 0,
+    "cumEnd": 61849.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-06",
+    "todayNet": 91.41,
+    "yesterdayNet": 102.06,
+    "consumption": -10.65,
+    "fwdAvg": 91.41,
+    "revAvg": 0,
+    "cumEnd": 61895.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-07",
+    "todayNet": 82.29,
+    "yesterdayNet": 91.41,
+    "consumption": -9.12,
+    "fwdAvg": 87.08,
+    "revAvg": -4.8,
+    "cumEnd": 61936.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-08",
+    "todayNet": 90.73,
+    "yesterdayNet": 82.29,
+    "consumption": 8.44,
+    "fwdAvg": 90.73,
+    "revAvg": 0,
+    "cumEnd": 61982.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-09",
+    "todayNet": 101.54,
+    "yesterdayNet": 90.73,
+    "consumption": 10.81,
+    "fwdAvg": 101.54,
+    "revAvg": 0,
+    "cumEnd": 62032.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-10",
+    "todayNet": 102.96,
+    "yesterdayNet": 101.54,
+    "consumption": 1.42,
+    "fwdAvg": 102.96,
+    "revAvg": 0,
+    "cumEnd": 62084.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-11",
+    "todayNet": 108.89,
+    "yesterdayNet": 102.96,
+    "consumption": 5.93,
+    "fwdAvg": 108.89,
+    "revAvg": 0,
+    "cumEnd": 62138.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-12",
+    "todayNet": 94.37,
+    "yesterdayNet": 108.89,
+    "consumption": -14.52,
+    "fwdAvg": 94.37,
+    "revAvg": 0,
+    "cumEnd": 62186
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-13",
+    "todayNet": 92.49,
+    "yesterdayNet": 94.37,
+    "consumption": -1.88,
+    "fwdAvg": 92.49,
+    "revAvg": 0,
+    "cumEnd": 62232.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-14",
+    "todayNet": 95.53,
+    "yesterdayNet": 92.49,
+    "consumption": 3.04,
+    "fwdAvg": 95.53,
+    "revAvg": 0,
+    "cumEnd": 62280
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-15",
+    "todayNet": 109.57,
+    "yesterdayNet": 95.53,
+    "consumption": 14.04,
+    "fwdAvg": 109.57,
+    "revAvg": 0,
+    "cumEnd": 62334.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-16",
+    "todayNet": 102.66,
+    "yesterdayNet": 109.57,
+    "consumption": -6.91,
+    "fwdAvg": 102.66,
+    "revAvg": 0,
+    "cumEnd": 62386.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-17",
+    "todayNet": 108.27,
+    "yesterdayNet": 102.66,
+    "consumption": 5.61,
+    "fwdAvg": 108.27,
+    "revAvg": 0,
+    "cumEnd": 62440.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-18",
+    "todayNet": 97.4,
+    "yesterdayNet": 108.27,
+    "consumption": -10.87,
+    "fwdAvg": 97.4,
+    "revAvg": 0,
+    "cumEnd": 62489
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-19",
+    "todayNet": 99.16,
+    "yesterdayNet": 97.4,
+    "consumption": 1.76,
+    "fwdAvg": 99.16,
+    "revAvg": 0,
+    "cumEnd": 62538.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-20",
+    "todayNet": 109.41,
+    "yesterdayNet": 99.16,
+    "consumption": 10.25,
+    "fwdAvg": 109.41,
+    "revAvg": 0,
+    "cumEnd": 62593.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-21",
+    "todayNet": 90.22,
+    "yesterdayNet": 109.41,
+    "consumption": -19.19,
+    "fwdAvg": 90.22,
+    "revAvg": 0,
+    "cumEnd": 62638.4
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-22",
+    "todayNet": 106.37,
+    "yesterdayNet": 90.22,
+    "consumption": 16.15,
+    "fwdAvg": 106.37,
+    "revAvg": 0,
+    "cumEnd": 62691.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-23",
+    "todayNet": 99.27,
+    "yesterdayNet": 106.37,
+    "consumption": -7.1,
+    "fwdAvg": 99.39,
+    "revAvg": -0.12,
+    "cumEnd": 62741.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-24",
+    "todayNet": 101.42,
+    "yesterdayNet": 99.27,
+    "consumption": 2.15,
+    "fwdAvg": 101.42,
+    "revAvg": 0,
+    "cumEnd": 62791.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-25",
+    "todayNet": 84.85,
+    "yesterdayNet": 101.42,
+    "consumption": -16.57,
+    "fwdAvg": 89.19,
+    "revAvg": -4.34,
+    "cumEnd": 62834.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-26",
+    "todayNet": 101.34,
+    "yesterdayNet": 84.85,
+    "consumption": 16.49,
+    "fwdAvg": 101.34,
+    "revAvg": 0,
+    "cumEnd": 62885
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-27",
+    "todayNet": 98.24,
+    "yesterdayNet": 101.34,
+    "consumption": -3.1,
+    "fwdAvg": 98.24,
+    "revAvg": 0,
+    "cumEnd": 62934.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-28",
+    "todayNet": 97.2,
+    "yesterdayNet": 98.24,
+    "consumption": -1.04,
+    "fwdAvg": 97.2,
+    "revAvg": 0,
+    "cumEnd": 62982.7
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-29",
+    "todayNet": 106.41,
+    "yesterdayNet": 97.2,
+    "consumption": 9.21,
+    "fwdAvg": 106.41,
+    "revAvg": 0,
+    "cumEnd": 63035.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-04-30",
+    "todayNet": 95.96,
+    "yesterdayNet": 106.41,
+    "consumption": -10.45,
+    "fwdAvg": 95.96,
+    "revAvg": 0,
+    "cumEnd": 63083.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-01",
+    "todayNet": 103.34,
+    "yesterdayNet": 95.96,
+    "consumption": 7.38,
+    "fwdAvg": 103.34,
+    "revAvg": 0,
+    "cumEnd": 63135.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-02",
+    "todayNet": 95.17,
+    "yesterdayNet": 103.34,
+    "consumption": -8.17,
+    "fwdAvg": 95.17,
+    "revAvg": 0,
+    "cumEnd": 63183.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-03",
+    "todayNet": 94.07,
+    "yesterdayNet": 95.17,
+    "consumption": -1.1,
+    "fwdAvg": 94.07,
+    "revAvg": 0,
+    "cumEnd": 63230.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-04",
+    "todayNet": 89.37,
+    "yesterdayNet": 94.07,
+    "consumption": -4.7,
+    "fwdAvg": 89.37,
+    "revAvg": 0,
+    "cumEnd": 63274.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-05",
+    "todayNet": 94.56,
+    "yesterdayNet": 89.37,
+    "consumption": 5.19,
+    "fwdAvg": 94.56,
+    "revAvg": 0,
+    "cumEnd": 63322.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-06",
+    "todayNet": 88.79,
+    "yesterdayNet": 94.56,
+    "consumption": -5.77,
+    "fwdAvg": 88.79,
+    "revAvg": 0,
+    "cumEnd": 63366.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-07",
+    "todayNet": 85.24,
+    "yesterdayNet": 88.79,
+    "consumption": -3.55,
+    "fwdAvg": 85.24,
+    "revAvg": 0,
+    "cumEnd": 63409.2
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-08",
+    "todayNet": 95.51,
+    "yesterdayNet": 85.24,
+    "consumption": 10.27,
+    "fwdAvg": 95.51,
+    "revAvg": 0,
+    "cumEnd": 63456.9
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-09",
+    "todayNet": 93.82,
+    "yesterdayNet": 95.51,
+    "consumption": -1.69,
+    "fwdAvg": 94.43,
+    "revAvg": -0.61,
+    "cumEnd": 63503.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-10",
+    "todayNet": 105.82,
+    "yesterdayNet": 93.82,
+    "consumption": 12,
+    "fwdAvg": 108.41,
+    "revAvg": -2.59,
+    "cumEnd": 63556.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-11",
+    "todayNet": 99.15,
+    "yesterdayNet": 105.82,
+    "consumption": -6.67,
+    "fwdAvg": 99.15,
+    "revAvg": 0,
+    "cumEnd": 63606.3
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-12",
+    "todayNet": 99.48,
+    "yesterdayNet": 99.15,
+    "consumption": 0.33,
+    "fwdAvg": 99.48,
+    "revAvg": 0,
+    "cumEnd": 63656.1
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-13",
+    "todayNet": 105.02,
+    "yesterdayNet": 99.48,
+    "consumption": 5.54,
+    "fwdAvg": 105.02,
+    "revAvg": 0,
+    "cumEnd": 63708.6
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-14",
+    "todayNet": 100.41,
+    "yesterdayNet": 105.02,
+    "consumption": -4.61,
+    "fwdAvg": 100.41,
+    "revAvg": 0,
+    "cumEnd": 63758.8
+  },
+  {
+    "meterId": "FM-04",
+    "date": "2026-05-15",
+    "todayNet": 92.45,
+    "yesterdayNet": 100.41,
+    "consumption": -7.96,
+    "fwdAvg": 92.45,
+    "revAvg": 0,
+    "cumEnd": 63805
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-15",
+    "todayNet": 106.27,
+    "yesterdayNet": 107.56,
+    "consumption": -1.29,
+    "fwdAvg": 106.27,
+    "revAvg": 0,
+    "cumEnd": 64253.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-16",
+    "todayNet": 105.55,
+    "yesterdayNet": 106.27,
+    "consumption": -0.72,
+    "fwdAvg": 106.9,
+    "revAvg": -1.35,
+    "cumEnd": 64305.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-17",
+    "todayNet": 102.2,
+    "yesterdayNet": 105.55,
+    "consumption": -3.35,
+    "fwdAvg": 102.2,
+    "revAvg": 0,
+    "cumEnd": 64357
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-18",
+    "todayNet": 103.88,
+    "yesterdayNet": 102.2,
+    "consumption": 1.68,
+    "fwdAvg": 103.88,
+    "revAvg": 0,
+    "cumEnd": 64409
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-19",
+    "todayNet": 114.25,
+    "yesterdayNet": 103.88,
+    "consumption": 10.37,
+    "fwdAvg": 114.25,
+    "revAvg": 0,
+    "cumEnd": 64466.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-20",
+    "todayNet": 106.91,
+    "yesterdayNet": 114.25,
+    "consumption": -7.34,
+    "fwdAvg": 106.95,
+    "revAvg": -0.04,
+    "cumEnd": 64519.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-21",
+    "todayNet": 96.89,
+    "yesterdayNet": 106.91,
+    "consumption": -10.02,
+    "fwdAvg": 96.89,
+    "revAvg": 0,
+    "cumEnd": 64568
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-22",
+    "todayNet": 115.04,
+    "yesterdayNet": 96.89,
+    "consumption": 18.15,
+    "fwdAvg": 115.04,
+    "revAvg": 0,
+    "cumEnd": 64625.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-23",
+    "todayNet": 114.3,
+    "yesterdayNet": 115.04,
+    "consumption": -0.74,
+    "fwdAvg": 114.3,
+    "revAvg": 0,
+    "cumEnd": 64682.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-24",
+    "todayNet": 102.8,
+    "yesterdayNet": 114.3,
+    "consumption": -11.5,
+    "fwdAvg": 102.8,
+    "revAvg": 0,
+    "cumEnd": 64734
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-25",
+    "todayNet": 105.33,
+    "yesterdayNet": 102.8,
+    "consumption": 2.53,
+    "fwdAvg": 105.33,
+    "revAvg": 0,
+    "cumEnd": 64786.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-26",
+    "todayNet": 110.07,
+    "yesterdayNet": 105.33,
+    "consumption": 4.74,
+    "fwdAvg": 110.07,
+    "revAvg": 0,
+    "cumEnd": 64841.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-27",
+    "todayNet": 100.13,
+    "yesterdayNet": 110.07,
+    "consumption": -9.94,
+    "fwdAvg": 100.13,
+    "revAvg": 0,
+    "cumEnd": 64891.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-02-28",
+    "todayNet": 119.27,
+    "yesterdayNet": 100.13,
+    "consumption": 19.14,
+    "fwdAvg": 119.27,
+    "revAvg": 0,
+    "cumEnd": 64951.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-01",
+    "todayNet": 111.54,
+    "yesterdayNet": 119.27,
+    "consumption": -7.73,
+    "fwdAvg": 111.54,
+    "revAvg": 0,
+    "cumEnd": 65007.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-02",
+    "todayNet": 112.88,
+    "yesterdayNet": 111.54,
+    "consumption": 1.34,
+    "fwdAvg": 112.88,
+    "revAvg": 0,
+    "cumEnd": 65063.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-03",
+    "todayNet": 113.85,
+    "yesterdayNet": 112.88,
+    "consumption": 0.97,
+    "fwdAvg": 117.29,
+    "revAvg": -3.44,
+    "cumEnd": 65120.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-04",
+    "todayNet": 117.01,
+    "yesterdayNet": 113.85,
+    "consumption": 3.16,
+    "fwdAvg": 117.01,
+    "revAvg": 0,
+    "cumEnd": 65179.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-05",
+    "todayNet": 101.32,
+    "yesterdayNet": 117.01,
+    "consumption": -15.69,
+    "fwdAvg": 101.32,
+    "revAvg": 0,
+    "cumEnd": 65229.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-06",
+    "todayNet": 109.4,
+    "yesterdayNet": 101.32,
+    "consumption": 8.08,
+    "fwdAvg": 113.56,
+    "revAvg": -4.16,
+    "cumEnd": 65284.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-07",
+    "todayNet": 100.52,
+    "yesterdayNet": 109.4,
+    "consumption": -8.88,
+    "fwdAvg": 100.52,
+    "revAvg": 0,
+    "cumEnd": 65334.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-08",
+    "todayNet": 100.62,
+    "yesterdayNet": 100.52,
+    "consumption": 0.1,
+    "fwdAvg": 100.62,
+    "revAvg": 0,
+    "cumEnd": 65385
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-09",
+    "todayNet": 120.9,
+    "yesterdayNet": 100.62,
+    "consumption": 20.28,
+    "fwdAvg": 120.9,
+    "revAvg": 0,
+    "cumEnd": 65445.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-10",
+    "todayNet": 103.73,
+    "yesterdayNet": 120.9,
+    "consumption": -17.17,
+    "fwdAvg": 103.73,
+    "revAvg": 0,
+    "cumEnd": 65497.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-11",
+    "todayNet": 116.77,
+    "yesterdayNet": 103.73,
+    "consumption": 13.04,
+    "fwdAvg": 116.77,
+    "revAvg": 0,
+    "cumEnd": 65555.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-12",
+    "todayNet": 106.66,
+    "yesterdayNet": 116.77,
+    "consumption": -10.11,
+    "fwdAvg": 106.66,
+    "revAvg": 0,
+    "cumEnd": 65609
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-13",
+    "todayNet": 111.19,
+    "yesterdayNet": 106.66,
+    "consumption": 4.53,
+    "fwdAvg": 112.61,
+    "revAvg": -1.42,
+    "cumEnd": 65664.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-14",
+    "todayNet": 102.92,
+    "yesterdayNet": 111.19,
+    "consumption": -8.27,
+    "fwdAvg": 102.92,
+    "revAvg": 0,
+    "cumEnd": 65716.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-15",
+    "todayNet": 116.4,
+    "yesterdayNet": 102.92,
+    "consumption": 13.48,
+    "fwdAvg": 116.4,
+    "revAvg": 0,
+    "cumEnd": 65774.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-16",
+    "todayNet": 103.01,
+    "yesterdayNet": 116.4,
+    "consumption": -13.39,
+    "fwdAvg": 103.01,
+    "revAvg": 0,
+    "cumEnd": 65825.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-17",
+    "todayNet": 100.13,
+    "yesterdayNet": 103.01,
+    "consumption": -2.88,
+    "fwdAvg": 100.13,
+    "revAvg": 0,
+    "cumEnd": 65875.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-18",
+    "todayNet": 114.92,
+    "yesterdayNet": 100.13,
+    "consumption": 14.79,
+    "fwdAvg": 114.92,
+    "revAvg": 0,
+    "cumEnd": 65933.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-19",
+    "todayNet": 112.58,
+    "yesterdayNet": 114.92,
+    "consumption": -2.34,
+    "fwdAvg": 112.58,
+    "revAvg": 0,
+    "cumEnd": 65989.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-20",
+    "todayNet": 100.73,
+    "yesterdayNet": 112.58,
+    "consumption": -11.85,
+    "fwdAvg": 100.73,
+    "revAvg": 0,
+    "cumEnd": 66040
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-21",
+    "todayNet": 103.08,
+    "yesterdayNet": 100.73,
+    "consumption": 2.35,
+    "fwdAvg": 103.08,
+    "revAvg": 0,
+    "cumEnd": 66091.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-22",
+    "todayNet": 96.34,
+    "yesterdayNet": 103.08,
+    "consumption": -6.74,
+    "fwdAvg": 96.34,
+    "revAvg": 0,
+    "cumEnd": 66139.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-23",
+    "todayNet": 118.07,
+    "yesterdayNet": 96.34,
+    "consumption": 21.73,
+    "fwdAvg": 118.07,
+    "revAvg": 0,
+    "cumEnd": 66198.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-24",
+    "todayNet": 104.42,
+    "yesterdayNet": 118.07,
+    "consumption": -13.65,
+    "fwdAvg": 104.42,
+    "revAvg": 0,
+    "cumEnd": 66250.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-25",
+    "todayNet": 108.93,
+    "yesterdayNet": 104.42,
+    "consumption": 4.51,
+    "fwdAvg": 108.93,
+    "revAvg": 0,
+    "cumEnd": 66305.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-26",
+    "todayNet": 117.24,
+    "yesterdayNet": 108.93,
+    "consumption": 8.31,
+    "fwdAvg": 117.24,
+    "revAvg": 0,
+    "cumEnd": 66364
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-27",
+    "todayNet": 115.71,
+    "yesterdayNet": 117.24,
+    "consumption": -1.53,
+    "fwdAvg": 115.71,
+    "revAvg": 0,
+    "cumEnd": 66421.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-28",
+    "todayNet": 100.78,
+    "yesterdayNet": 115.71,
+    "consumption": -14.93,
+    "fwdAvg": 100.78,
+    "revAvg": 0,
+    "cumEnd": 66472.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-29",
+    "todayNet": 120.64,
+    "yesterdayNet": 100.78,
+    "consumption": 19.86,
+    "fwdAvg": 120.64,
+    "revAvg": 0,
+    "cumEnd": 66532.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-30",
+    "todayNet": 109.05,
+    "yesterdayNet": 120.64,
+    "consumption": -11.59,
+    "fwdAvg": 109.73,
+    "revAvg": -0.68,
+    "cumEnd": 66587.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-03-31",
+    "todayNet": 107.96,
+    "yesterdayNet": 109.05,
+    "consumption": -1.09,
+    "fwdAvg": 107.96,
+    "revAvg": 0,
+    "cumEnd": 66641.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-01",
+    "todayNet": 97.06,
+    "yesterdayNet": 107.96,
+    "consumption": -10.9,
+    "fwdAvg": 99.71,
+    "revAvg": -2.66,
+    "cumEnd": 66689.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-02",
+    "todayNet": 102.61,
+    "yesterdayNet": 97.06,
+    "consumption": 5.55,
+    "fwdAvg": 102.61,
+    "revAvg": 0,
+    "cumEnd": 66740.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-03",
+    "todayNet": 103.78,
+    "yesterdayNet": 102.61,
+    "consumption": 1.17,
+    "fwdAvg": 103.78,
+    "revAvg": 0,
+    "cumEnd": 66792.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-04",
+    "todayNet": 106.67,
+    "yesterdayNet": 103.78,
+    "consumption": 2.89,
+    "fwdAvg": 106.67,
+    "revAvg": 0,
+    "cumEnd": 66846.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-05",
+    "todayNet": 104.88,
+    "yesterdayNet": 106.67,
+    "consumption": -1.79,
+    "fwdAvg": 104.88,
+    "revAvg": 0,
+    "cumEnd": 66898.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-06",
+    "todayNet": 119.04,
+    "yesterdayNet": 104.88,
+    "consumption": 14.16,
+    "fwdAvg": 119.04,
+    "revAvg": 0,
+    "cumEnd": 66958.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-07",
+    "todayNet": 109.29,
+    "yesterdayNet": 119.04,
+    "consumption": -9.75,
+    "fwdAvg": 109.29,
+    "revAvg": 0,
+    "cumEnd": 67012.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-08",
+    "todayNet": 97.71,
+    "yesterdayNet": 109.29,
+    "consumption": -11.58,
+    "fwdAvg": 100.85,
+    "revAvg": -3.15,
+    "cumEnd": 67061.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-09",
+    "todayNet": 103.85,
+    "yesterdayNet": 97.71,
+    "consumption": 6.14,
+    "fwdAvg": 103.85,
+    "revAvg": 0,
+    "cumEnd": 67113.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-10",
+    "todayNet": 119.35,
+    "yesterdayNet": 103.85,
+    "consumption": 15.5,
+    "fwdAvg": 119.35,
+    "revAvg": 0,
+    "cumEnd": 67173.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-11",
+    "todayNet": 117.16,
+    "yesterdayNet": 119.35,
+    "consumption": -2.19,
+    "fwdAvg": 120.31,
+    "revAvg": -3.15,
+    "cumEnd": 67231.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-12",
+    "todayNet": 98.62,
+    "yesterdayNet": 117.16,
+    "consumption": -18.54,
+    "fwdAvg": 98.62,
+    "revAvg": 0,
+    "cumEnd": 67281.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-13",
+    "todayNet": 102.31,
+    "yesterdayNet": 98.62,
+    "consumption": 3.69,
+    "fwdAvg": 102.31,
+    "revAvg": 0,
+    "cumEnd": 67332.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-14",
+    "todayNet": 114.28,
+    "yesterdayNet": 102.31,
+    "consumption": 11.97,
+    "fwdAvg": 114.28,
+    "revAvg": 0,
+    "cumEnd": 67389.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-15",
+    "todayNet": 108.34,
+    "yesterdayNet": 114.28,
+    "consumption": -5.94,
+    "fwdAvg": 108.34,
+    "revAvg": 0,
+    "cumEnd": 67443.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-16",
+    "todayNet": 103.45,
+    "yesterdayNet": 108.34,
+    "consumption": -4.89,
+    "fwdAvg": 103.45,
+    "revAvg": 0,
+    "cumEnd": 67495.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-17",
+    "todayNet": 109.1,
+    "yesterdayNet": 103.45,
+    "consumption": 5.65,
+    "fwdAvg": 109.1,
+    "revAvg": 0,
+    "cumEnd": 67549.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-18",
+    "todayNet": 118.23,
+    "yesterdayNet": 109.1,
+    "consumption": 9.13,
+    "fwdAvg": 118.23,
+    "revAvg": 0,
+    "cumEnd": 67609
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-19",
+    "todayNet": 100.32,
+    "yesterdayNet": 118.23,
+    "consumption": -17.91,
+    "fwdAvg": 100.32,
+    "revAvg": 0,
+    "cumEnd": 67659.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-20",
+    "todayNet": 101,
+    "yesterdayNet": 100.32,
+    "consumption": 0.68,
+    "fwdAvg": 102.07,
+    "revAvg": -1.08,
+    "cumEnd": 67709.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-21",
+    "todayNet": 95.12,
+    "yesterdayNet": 101,
+    "consumption": -5.88,
+    "fwdAvg": 96.51,
+    "revAvg": -1.39,
+    "cumEnd": 67757.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-22",
+    "todayNet": 114.37,
+    "yesterdayNet": 95.12,
+    "consumption": 19.25,
+    "fwdAvg": 114.37,
+    "revAvg": 0,
+    "cumEnd": 67814.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-23",
+    "todayNet": 102.95,
+    "yesterdayNet": 114.37,
+    "consumption": -11.42,
+    "fwdAvg": 102.95,
+    "revAvg": 0,
+    "cumEnd": 67865.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-24",
+    "todayNet": 102.06,
+    "yesterdayNet": 102.95,
+    "consumption": -0.89,
+    "fwdAvg": 102.06,
+    "revAvg": 0,
+    "cumEnd": 67916.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-25",
+    "todayNet": 120.56,
+    "yesterdayNet": 102.06,
+    "consumption": 18.5,
+    "fwdAvg": 121.15,
+    "revAvg": -0.58,
+    "cumEnd": 67977.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-26",
+    "todayNet": 98.06,
+    "yesterdayNet": 120.56,
+    "consumption": -22.5,
+    "fwdAvg": 98.06,
+    "revAvg": 0,
+    "cumEnd": 68026.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-27",
+    "todayNet": 109.87,
+    "yesterdayNet": 98.06,
+    "consumption": 11.81,
+    "fwdAvg": 113.97,
+    "revAvg": -4.1,
+    "cumEnd": 68081.1
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-28",
+    "todayNet": 114.33,
+    "yesterdayNet": 109.87,
+    "consumption": 4.46,
+    "fwdAvg": 114.33,
+    "revAvg": 0,
+    "cumEnd": 68138.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-29",
+    "todayNet": 120.08,
+    "yesterdayNet": 114.33,
+    "consumption": 5.75,
+    "fwdAvg": 120.08,
+    "revAvg": 0,
+    "cumEnd": 68198.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-04-30",
+    "todayNet": 108.47,
+    "yesterdayNet": 120.08,
+    "consumption": -11.61,
+    "fwdAvg": 108.47,
+    "revAvg": 0,
+    "cumEnd": 68252.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-01",
+    "todayNet": 110.54,
+    "yesterdayNet": 108.47,
+    "consumption": 2.07,
+    "fwdAvg": 110.54,
+    "revAvg": 0,
+    "cumEnd": 68307.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-02",
+    "todayNet": 106.4,
+    "yesterdayNet": 110.54,
+    "consumption": -4.14,
+    "fwdAvg": 106.4,
+    "revAvg": 0,
+    "cumEnd": 68361
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-03",
+    "todayNet": 108.65,
+    "yesterdayNet": 106.4,
+    "consumption": 2.25,
+    "fwdAvg": 108.65,
+    "revAvg": 0,
+    "cumEnd": 68415.4
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-04",
+    "todayNet": 118.84,
+    "yesterdayNet": 108.65,
+    "consumption": 10.19,
+    "fwdAvg": 118.84,
+    "revAvg": 0,
+    "cumEnd": 68474.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-05",
+    "todayNet": 98.9,
+    "yesterdayNet": 118.84,
+    "consumption": -19.94,
+    "fwdAvg": 98.9,
+    "revAvg": 0,
+    "cumEnd": 68524.2
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-06",
+    "todayNet": 98.59,
+    "yesterdayNet": 98.9,
+    "consumption": -0.31,
+    "fwdAvg": 98.59,
+    "revAvg": 0,
+    "cumEnd": 68573.5
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-07",
+    "todayNet": 121.03,
+    "yesterdayNet": 98.59,
+    "consumption": 22.44,
+    "fwdAvg": 121.03,
+    "revAvg": 0,
+    "cumEnd": 68634
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-08",
+    "todayNet": 99.19,
+    "yesterdayNet": 121.03,
+    "consumption": -21.84,
+    "fwdAvg": 99.19,
+    "revAvg": 0,
+    "cumEnd": 68683.6
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-09",
+    "todayNet": 110.13,
+    "yesterdayNet": 99.19,
+    "consumption": 10.94,
+    "fwdAvg": 110.13,
+    "revAvg": 0,
+    "cumEnd": 68738.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-10",
+    "todayNet": 103.25,
+    "yesterdayNet": 110.13,
+    "consumption": -6.88,
+    "fwdAvg": 106.5,
+    "revAvg": -3.25,
+    "cumEnd": 68790.3
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-11",
+    "todayNet": 109.09,
+    "yesterdayNet": 103.25,
+    "consumption": 5.84,
+    "fwdAvg": 109.09,
+    "revAvg": 0,
+    "cumEnd": 68844.9
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-12",
+    "todayNet": 111.83,
+    "yesterdayNet": 109.09,
+    "consumption": 2.74,
+    "fwdAvg": 111.83,
+    "revAvg": 0,
+    "cumEnd": 68900.8
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-13",
+    "todayNet": 117.78,
+    "yesterdayNet": 111.83,
+    "consumption": 5.95,
+    "fwdAvg": 117.78,
+    "revAvg": 0,
+    "cumEnd": 68959.7
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-14",
+    "todayNet": 120.72,
+    "yesterdayNet": 117.78,
+    "consumption": 2.94,
+    "fwdAvg": 120.72,
+    "revAvg": 0,
+    "cumEnd": 69020
+  },
+  {
+    "meterId": "FM-05",
+    "date": "2026-05-15",
+    "todayNet": 111.33,
+    "yesterdayNet": 120.72,
+    "consumption": -9.39,
+    "fwdAvg": 111.33,
+    "revAvg": 0,
+    "cumEnd": 69075.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-15",
+    "todayNet": 107.47,
+    "yesterdayNet": 119.3,
+    "consumption": -11.83,
+    "fwdAvg": 108.13,
+    "revAvg": -0.66,
+    "cumEnd": 69053.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-16",
+    "todayNet": 106.86,
+    "yesterdayNet": 107.47,
+    "consumption": -0.61,
+    "fwdAvg": 108.73,
+    "revAvg": -1.87,
+    "cumEnd": 69107.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-17",
+    "todayNet": 124.71,
+    "yesterdayNet": 106.86,
+    "consumption": 17.85,
+    "fwdAvg": 124.71,
+    "revAvg": 0,
+    "cumEnd": 69169.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-18",
+    "todayNet": 123.62,
+    "yesterdayNet": 124.71,
+    "consumption": -1.09,
+    "fwdAvg": 123.62,
+    "revAvg": 0,
+    "cumEnd": 69231.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-19",
+    "todayNet": 125.35,
+    "yesterdayNet": 123.62,
+    "consumption": 1.73,
+    "fwdAvg": 125.35,
+    "revAvg": 0,
+    "cumEnd": 69294
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-20",
+    "todayNet": 132.82,
+    "yesterdayNet": 125.35,
+    "consumption": 7.47,
+    "fwdAvg": 132.82,
+    "revAvg": 0,
+    "cumEnd": 69360.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-21",
+    "todayNet": 115.26,
+    "yesterdayNet": 132.82,
+    "consumption": -17.56,
+    "fwdAvg": 115.26,
+    "revAvg": 0,
+    "cumEnd": 69418
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-22",
+    "todayNet": 113.26,
+    "yesterdayNet": 115.26,
+    "consumption": -2,
+    "fwdAvg": 113.26,
+    "revAvg": 0,
+    "cumEnd": 69474.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-23",
+    "todayNet": 126.84,
+    "yesterdayNet": 113.26,
+    "consumption": 13.58,
+    "fwdAvg": 126.84,
+    "revAvg": 0,
+    "cumEnd": 69538.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-24",
+    "todayNet": 127.8,
+    "yesterdayNet": 126.84,
+    "consumption": 0.96,
+    "fwdAvg": 127.8,
+    "revAvg": 0,
+    "cumEnd": 69602
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-25",
+    "todayNet": 115.98,
+    "yesterdayNet": 127.8,
+    "consumption": -11.82,
+    "fwdAvg": 115.98,
+    "revAvg": 0,
+    "cumEnd": 69660
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-26",
+    "todayNet": 111.69,
+    "yesterdayNet": 115.98,
+    "consumption": -4.29,
+    "fwdAvg": 113.78,
+    "revAvg": -2.1,
+    "cumEnd": 69715.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-27",
+    "todayNet": 118.41,
+    "yesterdayNet": 111.69,
+    "consumption": 6.72,
+    "fwdAvg": 118.41,
+    "revAvg": 0,
+    "cumEnd": 69775
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-02-28",
+    "todayNet": 114.81,
+    "yesterdayNet": 118.41,
+    "consumption": -3.6,
+    "fwdAvg": 114.81,
+    "revAvg": 0,
+    "cumEnd": 69832.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-01",
+    "todayNet": 131.12,
+    "yesterdayNet": 114.81,
+    "consumption": 16.31,
+    "fwdAvg": 131.12,
+    "revAvg": 0,
+    "cumEnd": 69898
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-02",
+    "todayNet": 116.06,
+    "yesterdayNet": 131.12,
+    "consumption": -15.06,
+    "fwdAvg": 116.06,
+    "revAvg": 0,
+    "cumEnd": 69956
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-03",
+    "todayNet": 118.47,
+    "yesterdayNet": 116.06,
+    "consumption": 2.41,
+    "fwdAvg": 118.47,
+    "revAvg": 0,
+    "cumEnd": 70015.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-04",
+    "todayNet": 121.66,
+    "yesterdayNet": 118.47,
+    "consumption": 3.19,
+    "fwdAvg": 125.05,
+    "revAvg": -3.4,
+    "cumEnd": 70076.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-05",
+    "todayNet": 111.87,
+    "yesterdayNet": 121.66,
+    "consumption": -9.79,
+    "fwdAvg": 111.87,
+    "revAvg": 0,
+    "cumEnd": 70132
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-06",
+    "todayNet": 120.55,
+    "yesterdayNet": 111.87,
+    "consumption": 8.68,
+    "fwdAvg": 125.45,
+    "revAvg": -4.9,
+    "cumEnd": 70192.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-07",
+    "todayNet": 111.81,
+    "yesterdayNet": 120.55,
+    "consumption": -8.74,
+    "fwdAvg": 111.81,
+    "revAvg": 0,
+    "cumEnd": 70248.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-08",
+    "todayNet": 109.11,
+    "yesterdayNet": 111.81,
+    "consumption": -2.7,
+    "fwdAvg": 109.11,
+    "revAvg": 0,
+    "cumEnd": 70302.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-09",
+    "todayNet": 124.9,
+    "yesterdayNet": 109.11,
+    "consumption": 15.79,
+    "fwdAvg": 126.95,
+    "revAvg": -2.05,
+    "cumEnd": 70365.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-10",
+    "todayNet": 124.09,
+    "yesterdayNet": 124.9,
+    "consumption": -0.81,
+    "fwdAvg": 124.09,
+    "revAvg": 0,
+    "cumEnd": 70427.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-11",
+    "todayNet": 118.91,
+    "yesterdayNet": 124.09,
+    "consumption": -5.18,
+    "fwdAvg": 118.91,
+    "revAvg": 0,
+    "cumEnd": 70486.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-12",
+    "todayNet": 119.16,
+    "yesterdayNet": 118.91,
+    "consumption": 0.25,
+    "fwdAvg": 119.16,
+    "revAvg": 0,
+    "cumEnd": 70546.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-13",
+    "todayNet": 112.96,
+    "yesterdayNet": 119.16,
+    "consumption": -6.2,
+    "fwdAvg": 116.6,
+    "revAvg": -3.64,
+    "cumEnd": 70602.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-14",
+    "todayNet": 119.7,
+    "yesterdayNet": 112.96,
+    "consumption": 6.74,
+    "fwdAvg": 119.7,
+    "revAvg": 0,
+    "cumEnd": 70662.6
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-15",
+    "todayNet": 131.7,
+    "yesterdayNet": 119.7,
+    "consumption": 12,
+    "fwdAvg": 131.7,
+    "revAvg": 0,
+    "cumEnd": 70728.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-16",
+    "todayNet": 110.58,
+    "yesterdayNet": 131.7,
+    "consumption": -21.12,
+    "fwdAvg": 110.58,
+    "revAvg": 0,
+    "cumEnd": 70783.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-17",
+    "todayNet": 112.04,
+    "yesterdayNet": 110.58,
+    "consumption": 1.46,
+    "fwdAvg": 112.04,
+    "revAvg": 0,
+    "cumEnd": 70839.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-18",
+    "todayNet": 117.39,
+    "yesterdayNet": 112.04,
+    "consumption": 5.35,
+    "fwdAvg": 117.39,
+    "revAvg": 0,
+    "cumEnd": 70898.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-19",
+    "todayNet": 111.74,
+    "yesterdayNet": 117.39,
+    "consumption": -5.65,
+    "fwdAvg": 111.74,
+    "revAvg": 0,
+    "cumEnd": 70954.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-20",
+    "todayNet": 120.37,
+    "yesterdayNet": 111.74,
+    "consumption": 8.63,
+    "fwdAvg": 120.37,
+    "revAvg": 0,
+    "cumEnd": 71014.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-21",
+    "todayNet": 119.97,
+    "yesterdayNet": 120.37,
+    "consumption": -0.4,
+    "fwdAvg": 119.97,
+    "revAvg": 0,
+    "cumEnd": 71074.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-22",
+    "todayNet": 127.3,
+    "yesterdayNet": 119.97,
+    "consumption": 7.33,
+    "fwdAvg": 127.3,
+    "revAvg": 0,
+    "cumEnd": 71138.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-23",
+    "todayNet": 127.68,
+    "yesterdayNet": 127.3,
+    "consumption": 0.38,
+    "fwdAvg": 127.68,
+    "revAvg": 0,
+    "cumEnd": 71202
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-24",
+    "todayNet": 115.5,
+    "yesterdayNet": 127.68,
+    "consumption": -12.18,
+    "fwdAvg": 115.5,
+    "revAvg": 0,
+    "cumEnd": 71259.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-25",
+    "todayNet": 124.19,
+    "yesterdayNet": 115.5,
+    "consumption": 8.69,
+    "fwdAvg": 124.19,
+    "revAvg": 0,
+    "cumEnd": 71321.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-26",
+    "todayNet": 127.92,
+    "yesterdayNet": 124.19,
+    "consumption": 3.73,
+    "fwdAvg": 128.79,
+    "revAvg": -0.87,
+    "cumEnd": 71385.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-27",
+    "todayNet": 127.47,
+    "yesterdayNet": 127.92,
+    "consumption": -0.45,
+    "fwdAvg": 127.47,
+    "revAvg": 0,
+    "cumEnd": 71449.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-28",
+    "todayNet": 121.26,
+    "yesterdayNet": 127.47,
+    "consumption": -6.21,
+    "fwdAvg": 121.26,
+    "revAvg": 0,
+    "cumEnd": 71510.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-29",
+    "todayNet": 114.37,
+    "yesterdayNet": 121.26,
+    "consumption": -6.89,
+    "fwdAvg": 114.37,
+    "revAvg": 0,
+    "cumEnd": 71567.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-30",
+    "todayNet": 113.46,
+    "yesterdayNet": 114.37,
+    "consumption": -0.91,
+    "fwdAvg": 113.46,
+    "revAvg": 0,
+    "cumEnd": 71624.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-03-31",
+    "todayNet": 116.36,
+    "yesterdayNet": 113.46,
+    "consumption": 2.9,
+    "fwdAvg": 116.36,
+    "revAvg": 0,
+    "cumEnd": 71682.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-01",
+    "todayNet": 130.86,
+    "yesterdayNet": 116.36,
+    "consumption": 14.5,
+    "fwdAvg": 130.86,
+    "revAvg": 0,
+    "cumEnd": 71747.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-02",
+    "todayNet": 109.32,
+    "yesterdayNet": 130.86,
+    "consumption": -21.54,
+    "fwdAvg": 109.32,
+    "revAvg": 0,
+    "cumEnd": 71802.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-03",
+    "todayNet": 111.13,
+    "yesterdayNet": 109.32,
+    "consumption": 1.81,
+    "fwdAvg": 111.13,
+    "revAvg": 0,
+    "cumEnd": 71857.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-04",
+    "todayNet": 120.3,
+    "yesterdayNet": 111.13,
+    "consumption": 9.17,
+    "fwdAvg": 120.3,
+    "revAvg": 0,
+    "cumEnd": 71918.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-05",
+    "todayNet": 125.42,
+    "yesterdayNet": 120.3,
+    "consumption": 5.12,
+    "fwdAvg": 125.42,
+    "revAvg": 0,
+    "cumEnd": 71980.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-06",
+    "todayNet": 132.62,
+    "yesterdayNet": 125.42,
+    "consumption": 7.2,
+    "fwdAvg": 132.62,
+    "revAvg": 0,
+    "cumEnd": 72047.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-07",
+    "todayNet": 114.37,
+    "yesterdayNet": 132.62,
+    "consumption": -18.25,
+    "fwdAvg": 114.37,
+    "revAvg": 0,
+    "cumEnd": 72104.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-08",
+    "todayNet": 113.37,
+    "yesterdayNet": 114.37,
+    "consumption": -1,
+    "fwdAvg": 113.37,
+    "revAvg": 0,
+    "cumEnd": 72161
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-09",
+    "todayNet": 129.06,
+    "yesterdayNet": 113.37,
+    "consumption": 15.69,
+    "fwdAvg": 129.06,
+    "revAvg": 0,
+    "cumEnd": 72225.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-10",
+    "todayNet": 111.24,
+    "yesterdayNet": 129.06,
+    "consumption": -17.82,
+    "fwdAvg": 111.24,
+    "revAvg": 0,
+    "cumEnd": 72281.1
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-11",
+    "todayNet": 110.83,
+    "yesterdayNet": 111.24,
+    "consumption": -0.41,
+    "fwdAvg": 112.36,
+    "revAvg": -1.53,
+    "cumEnd": 72336.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-12",
+    "todayNet": 125.47,
+    "yesterdayNet": 110.83,
+    "consumption": 14.64,
+    "fwdAvg": 125.47,
+    "revAvg": 0,
+    "cumEnd": 72399.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-13",
+    "todayNet": 126.02,
+    "yesterdayNet": 125.47,
+    "consumption": 0.55,
+    "fwdAvg": 126.89,
+    "revAvg": -0.88,
+    "cumEnd": 72462.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-14",
+    "todayNet": 114.27,
+    "yesterdayNet": 126.02,
+    "consumption": -11.75,
+    "fwdAvg": 114.27,
+    "revAvg": 0,
+    "cumEnd": 72519.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-15",
+    "todayNet": 120.65,
+    "yesterdayNet": 114.27,
+    "consumption": 6.38,
+    "fwdAvg": 120.65,
+    "revAvg": 0,
+    "cumEnd": 72579.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-16",
+    "todayNet": 111.84,
+    "yesterdayNet": 120.65,
+    "consumption": -8.81,
+    "fwdAvg": 116.55,
+    "revAvg": -4.72,
+    "cumEnd": 72635.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-17",
+    "todayNet": 111.36,
+    "yesterdayNet": 111.84,
+    "consumption": -0.48,
+    "fwdAvg": 111.36,
+    "revAvg": 0,
+    "cumEnd": 72691.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-18",
+    "todayNet": 115.64,
+    "yesterdayNet": 111.36,
+    "consumption": 4.28,
+    "fwdAvg": 115.64,
+    "revAvg": 0,
+    "cumEnd": 72749.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-19",
+    "todayNet": 119.24,
+    "yesterdayNet": 115.64,
+    "consumption": 3.6,
+    "fwdAvg": 119.24,
+    "revAvg": 0,
+    "cumEnd": 72808.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-20",
+    "todayNet": 128.28,
+    "yesterdayNet": 119.24,
+    "consumption": 9.04,
+    "fwdAvg": 128.28,
+    "revAvg": 0,
+    "cumEnd": 72872.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-21",
+    "todayNet": 113.01,
+    "yesterdayNet": 128.28,
+    "consumption": -15.27,
+    "fwdAvg": 113.01,
+    "revAvg": 0,
+    "cumEnd": 72929.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-22",
+    "todayNet": 114.73,
+    "yesterdayNet": 113.01,
+    "consumption": 1.72,
+    "fwdAvg": 114.73,
+    "revAvg": 0,
+    "cumEnd": 72986.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-23",
+    "todayNet": 122.75,
+    "yesterdayNet": 114.73,
+    "consumption": 8.02,
+    "fwdAvg": 122.75,
+    "revAvg": 0,
+    "cumEnd": 73048.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-24",
+    "todayNet": 118.52,
+    "yesterdayNet": 122.75,
+    "consumption": -4.23,
+    "fwdAvg": 118.52,
+    "revAvg": 0,
+    "cumEnd": 73107.4
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-25",
+    "todayNet": 110.37,
+    "yesterdayNet": 118.52,
+    "consumption": -8.15,
+    "fwdAvg": 110.37,
+    "revAvg": 0,
+    "cumEnd": 73162.6
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-26",
+    "todayNet": 123.92,
+    "yesterdayNet": 110.37,
+    "consumption": 13.55,
+    "fwdAvg": 123.92,
+    "revAvg": 0,
+    "cumEnd": 73224.6
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-27",
+    "todayNet": 115.38,
+    "yesterdayNet": 123.92,
+    "consumption": -8.54,
+    "fwdAvg": 115.38,
+    "revAvg": 0,
+    "cumEnd": 73282.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-28",
+    "todayNet": 128.06,
+    "yesterdayNet": 115.38,
+    "consumption": 12.68,
+    "fwdAvg": 128.06,
+    "revAvg": 0,
+    "cumEnd": 73346.3
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-29",
+    "todayNet": 117.42,
+    "yesterdayNet": 128.06,
+    "consumption": -10.64,
+    "fwdAvg": 117.42,
+    "revAvg": 0,
+    "cumEnd": 73405
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-04-30",
+    "todayNet": 110.01,
+    "yesterdayNet": 117.42,
+    "consumption": -7.41,
+    "fwdAvg": 110.01,
+    "revAvg": 0,
+    "cumEnd": 73460
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-01",
+    "todayNet": 121.79,
+    "yesterdayNet": 110.01,
+    "consumption": 11.78,
+    "fwdAvg": 121.79,
+    "revAvg": 0,
+    "cumEnd": 73520.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-02",
+    "todayNet": 123.55,
+    "yesterdayNet": 121.79,
+    "consumption": 1.76,
+    "fwdAvg": 123.55,
+    "revAvg": 0,
+    "cumEnd": 73582.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-03",
+    "todayNet": 131.08,
+    "yesterdayNet": 123.55,
+    "consumption": 7.53,
+    "fwdAvg": 131.08,
+    "revAvg": 0,
+    "cumEnd": 73648.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-04",
+    "todayNet": 120.51,
+    "yesterdayNet": 131.08,
+    "consumption": -10.57,
+    "fwdAvg": 120.51,
+    "revAvg": 0,
+    "cumEnd": 73708.5
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-05",
+    "todayNet": 130.64,
+    "yesterdayNet": 120.51,
+    "consumption": 10.13,
+    "fwdAvg": 130.64,
+    "revAvg": 0,
+    "cumEnd": 73773.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-06",
+    "todayNet": 109.9,
+    "yesterdayNet": 130.64,
+    "consumption": -20.74,
+    "fwdAvg": 113.7,
+    "revAvg": -3.8,
+    "cumEnd": 73828.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-07",
+    "todayNet": 109.99,
+    "yesterdayNet": 109.9,
+    "consumption": 0.09,
+    "fwdAvg": 109.99,
+    "revAvg": 0,
+    "cumEnd": 73883.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-08",
+    "todayNet": 126.51,
+    "yesterdayNet": 109.99,
+    "consumption": 16.52,
+    "fwdAvg": 126.51,
+    "revAvg": 0,
+    "cumEnd": 73947
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-09",
+    "todayNet": 123.73,
+    "yesterdayNet": 126.51,
+    "consumption": -2.78,
+    "fwdAvg": 123.73,
+    "revAvg": 0,
+    "cumEnd": 74008.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-10",
+    "todayNet": 115.75,
+    "yesterdayNet": 123.73,
+    "consumption": -7.98,
+    "fwdAvg": 115.75,
+    "revAvg": 0,
+    "cumEnd": 74066.7
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-11",
+    "todayNet": 114.54,
+    "yesterdayNet": 115.75,
+    "consumption": -1.21,
+    "fwdAvg": 114.54,
+    "revAvg": 0,
+    "cumEnd": 74124
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-12",
+    "todayNet": 108.46,
+    "yesterdayNet": 114.54,
+    "consumption": -6.08,
+    "fwdAvg": 110.73,
+    "revAvg": -2.27,
+    "cumEnd": 74178.2
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-13",
+    "todayNet": 111.26,
+    "yesterdayNet": 108.46,
+    "consumption": 2.8,
+    "fwdAvg": 111.26,
+    "revAvg": 0,
+    "cumEnd": 74233.9
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-14",
+    "todayNet": 125.91,
+    "yesterdayNet": 111.26,
+    "consumption": 14.65,
+    "fwdAvg": 125.91,
+    "revAvg": 0,
+    "cumEnd": 74296.8
+  },
+  {
+    "meterId": "FM-06",
+    "date": "2026-05-15",
+    "todayNet": 121.35,
+    "yesterdayNet": 125.91,
+    "consumption": -4.56,
+    "fwdAvg": 121.38,
+    "revAvg": -0.04,
+    "cumEnd": 74357.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-15",
+    "todayNet": 122.73,
+    "yesterdayNet": 122.01,
+    "consumption": 0.72,
+    "fwdAvg": 122.73,
+    "revAvg": 0,
+    "cumEnd": 73861.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-16",
+    "todayNet": 122.45,
+    "yesterdayNet": 122.73,
+    "consumption": -0.28,
+    "fwdAvg": 122.45,
+    "revAvg": 0,
+    "cumEnd": 73922.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-17",
+    "todayNet": 119.47,
+    "yesterdayNet": 122.45,
+    "consumption": -2.98,
+    "fwdAvg": 119.47,
+    "revAvg": 0,
+    "cumEnd": 73982.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-18",
+    "todayNet": 127.01,
+    "yesterdayNet": 119.47,
+    "consumption": 7.54,
+    "fwdAvg": 127.01,
+    "revAvg": 0,
+    "cumEnd": 74045.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-19",
+    "todayNet": 131.6,
+    "yesterdayNet": 127.01,
+    "consumption": 4.59,
+    "fwdAvg": 131.6,
+    "revAvg": 0,
+    "cumEnd": 74111.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-20",
+    "todayNet": 117.13,
+    "yesterdayNet": 131.6,
+    "consumption": -14.47,
+    "fwdAvg": 117.13,
+    "revAvg": 0,
+    "cumEnd": 74170.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-21",
+    "todayNet": 131.01,
+    "yesterdayNet": 117.13,
+    "consumption": 13.88,
+    "fwdAvg": 131.01,
+    "revAvg": 0,
+    "cumEnd": 74235.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-22",
+    "todayNet": 126.2,
+    "yesterdayNet": 131.01,
+    "consumption": -4.81,
+    "fwdAvg": 126.2,
+    "revAvg": 0,
+    "cumEnd": 74298.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-23",
+    "todayNet": 126.7,
+    "yesterdayNet": 126.2,
+    "consumption": 0.5,
+    "fwdAvg": 127.18,
+    "revAvg": -0.48,
+    "cumEnd": 74362.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-24",
+    "todayNet": 117.97,
+    "yesterdayNet": 126.7,
+    "consumption": -8.73,
+    "fwdAvg": 117.97,
+    "revAvg": 0,
+    "cumEnd": 74421.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-25",
+    "todayNet": 135.24,
+    "yesterdayNet": 117.97,
+    "consumption": 17.27,
+    "fwdAvg": 135.39,
+    "revAvg": -0.15,
+    "cumEnd": 74488.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-26",
+    "todayNet": 122.07,
+    "yesterdayNet": 135.24,
+    "consumption": -13.17,
+    "fwdAvg": 122.07,
+    "revAvg": 0,
+    "cumEnd": 74549.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-27",
+    "todayNet": 125.26,
+    "yesterdayNet": 122.07,
+    "consumption": 3.19,
+    "fwdAvg": 125.26,
+    "revAvg": 0,
+    "cumEnd": 74612.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-02-28",
+    "todayNet": 125.1,
+    "yesterdayNet": 125.26,
+    "consumption": -0.16,
+    "fwdAvg": 125.1,
+    "revAvg": 0,
+    "cumEnd": 74675
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-01",
+    "todayNet": 125.65,
+    "yesterdayNet": 125.1,
+    "consumption": 0.55,
+    "fwdAvg": 125.65,
+    "revAvg": 0,
+    "cumEnd": 74737.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-02",
+    "todayNet": 132.64,
+    "yesterdayNet": 125.65,
+    "consumption": 6.99,
+    "fwdAvg": 132.64,
+    "revAvg": 0,
+    "cumEnd": 74804.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-03",
+    "todayNet": 126.01,
+    "yesterdayNet": 132.64,
+    "consumption": -6.63,
+    "fwdAvg": 126.01,
+    "revAvg": 0,
+    "cumEnd": 74867.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-04",
+    "todayNet": 112.39,
+    "yesterdayNet": 126.01,
+    "consumption": -13.62,
+    "fwdAvg": 112.39,
+    "revAvg": 0,
+    "cumEnd": 74923.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-05",
+    "todayNet": 130.26,
+    "yesterdayNet": 112.39,
+    "consumption": 17.87,
+    "fwdAvg": 130.26,
+    "revAvg": 0,
+    "cumEnd": 74988.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-06",
+    "todayNet": 113.91,
+    "yesterdayNet": 130.26,
+    "consumption": -16.35,
+    "fwdAvg": 113.91,
+    "revAvg": 0,
+    "cumEnd": 75045.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-07",
+    "todayNet": 129.55,
+    "yesterdayNet": 113.91,
+    "consumption": 15.64,
+    "fwdAvg": 129.55,
+    "revAvg": 0,
+    "cumEnd": 75110.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-08",
+    "todayNet": 120.03,
+    "yesterdayNet": 129.55,
+    "consumption": -9.52,
+    "fwdAvg": 120.03,
+    "revAvg": 0,
+    "cumEnd": 75170.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-09",
+    "todayNet": 129.72,
+    "yesterdayNet": 120.03,
+    "consumption": 9.69,
+    "fwdAvg": 129.72,
+    "revAvg": 0,
+    "cumEnd": 75235.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-10",
+    "todayNet": 131.96,
+    "yesterdayNet": 129.72,
+    "consumption": 2.24,
+    "fwdAvg": 131.96,
+    "revAvg": 0,
+    "cumEnd": 75301
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-11",
+    "todayNet": 131.29,
+    "yesterdayNet": 131.96,
+    "consumption": -0.67,
+    "fwdAvg": 134.77,
+    "revAvg": -3.49,
+    "cumEnd": 75366.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-12",
+    "todayNet": 131.85,
+    "yesterdayNet": 131.29,
+    "consumption": 0.56,
+    "fwdAvg": 135.08,
+    "revAvg": -3.23,
+    "cumEnd": 75432.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-13",
+    "todayNet": 133.09,
+    "yesterdayNet": 131.85,
+    "consumption": 1.24,
+    "fwdAvg": 133.09,
+    "revAvg": 0,
+    "cumEnd": 75499.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-14",
+    "todayNet": 130.42,
+    "yesterdayNet": 133.09,
+    "consumption": -2.67,
+    "fwdAvg": 134.18,
+    "revAvg": -3.76,
+    "cumEnd": 75564.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-15",
+    "todayNet": 131.46,
+    "yesterdayNet": 130.42,
+    "consumption": 1.04,
+    "fwdAvg": 131.46,
+    "revAvg": 0,
+    "cumEnd": 75630.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-16",
+    "todayNet": 111.85,
+    "yesterdayNet": 131.46,
+    "consumption": -19.61,
+    "fwdAvg": 115.2,
+    "revAvg": -3.35,
+    "cumEnd": 75686
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-17",
+    "todayNet": 108.52,
+    "yesterdayNet": 111.85,
+    "consumption": -3.33,
+    "fwdAvg": 111.16,
+    "revAvg": -2.64,
+    "cumEnd": 75740.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-18",
+    "todayNet": 111.69,
+    "yesterdayNet": 108.52,
+    "consumption": 3.17,
+    "fwdAvg": 111.69,
+    "revAvg": 0,
+    "cumEnd": 75796.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-19",
+    "todayNet": 129.14,
+    "yesterdayNet": 111.69,
+    "consumption": 17.45,
+    "fwdAvg": 129.14,
+    "revAvg": 0,
+    "cumEnd": 75860.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-20",
+    "todayNet": 134.03,
+    "yesterdayNet": 129.14,
+    "consumption": 4.89,
+    "fwdAvg": 134.03,
+    "revAvg": 0,
+    "cumEnd": 75927.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-21",
+    "todayNet": 118.81,
+    "yesterdayNet": 134.03,
+    "consumption": -15.22,
+    "fwdAvg": 118.81,
+    "revAvg": 0,
+    "cumEnd": 75987.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-22",
+    "todayNet": 132.51,
+    "yesterdayNet": 118.81,
+    "consumption": 13.7,
+    "fwdAvg": 132.51,
+    "revAvg": 0,
+    "cumEnd": 76053.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-23",
+    "todayNet": 123.66,
+    "yesterdayNet": 132.51,
+    "consumption": -8.85,
+    "fwdAvg": 123.66,
+    "revAvg": 0,
+    "cumEnd": 76115.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-24",
+    "todayNet": 125.73,
+    "yesterdayNet": 123.66,
+    "consumption": 2.07,
+    "fwdAvg": 130.1,
+    "revAvg": -4.37,
+    "cumEnd": 76178.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-25",
+    "todayNet": 125.72,
+    "yesterdayNet": 125.73,
+    "consumption": -0.01,
+    "fwdAvg": 125.72,
+    "revAvg": 0,
+    "cumEnd": 76240.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-26",
+    "todayNet": 119.84,
+    "yesterdayNet": 125.72,
+    "consumption": -5.88,
+    "fwdAvg": 119.84,
+    "revAvg": 0,
+    "cumEnd": 76300.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-27",
+    "todayNet": 122.03,
+    "yesterdayNet": 119.84,
+    "consumption": 2.19,
+    "fwdAvg": 122.03,
+    "revAvg": 0,
+    "cumEnd": 76361.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-28",
+    "todayNet": 113.46,
+    "yesterdayNet": 122.03,
+    "consumption": -8.57,
+    "fwdAvg": 113.46,
+    "revAvg": 0,
+    "cumEnd": 76418.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-29",
+    "todayNet": 111.95,
+    "yesterdayNet": 113.46,
+    "consumption": -1.51,
+    "fwdAvg": 111.95,
+    "revAvg": 0,
+    "cumEnd": 76474.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-30",
+    "todayNet": 112.67,
+    "yesterdayNet": 111.95,
+    "consumption": 0.72,
+    "fwdAvg": 112.67,
+    "revAvg": 0,
+    "cumEnd": 76530.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-03-31",
+    "todayNet": 125.27,
+    "yesterdayNet": 112.67,
+    "consumption": 12.6,
+    "fwdAvg": 125.27,
+    "revAvg": 0,
+    "cumEnd": 76593.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-01",
+    "todayNet": 119.59,
+    "yesterdayNet": 125.27,
+    "consumption": -5.68,
+    "fwdAvg": 121.66,
+    "revAvg": -2.07,
+    "cumEnd": 76653.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-02",
+    "todayNet": 115.61,
+    "yesterdayNet": 119.59,
+    "consumption": -3.98,
+    "fwdAvg": 115.61,
+    "revAvg": 0,
+    "cumEnd": 76711.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-03",
+    "todayNet": 110.77,
+    "yesterdayNet": 115.61,
+    "consumption": -4.84,
+    "fwdAvg": 110.77,
+    "revAvg": 0,
+    "cumEnd": 76766.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-04",
+    "todayNet": 112.06,
+    "yesterdayNet": 110.77,
+    "consumption": 1.29,
+    "fwdAvg": 112.06,
+    "revAvg": 0,
+    "cumEnd": 76822.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-05",
+    "todayNet": 113.43,
+    "yesterdayNet": 112.06,
+    "consumption": 1.37,
+    "fwdAvg": 117.92,
+    "revAvg": -4.49,
+    "cumEnd": 76879.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-06",
+    "todayNet": 125.25,
+    "yesterdayNet": 113.43,
+    "consumption": 11.82,
+    "fwdAvg": 125.25,
+    "revAvg": 0,
+    "cumEnd": 76941.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-07",
+    "todayNet": 128.31,
+    "yesterdayNet": 125.25,
+    "consumption": 3.06,
+    "fwdAvg": 128.31,
+    "revAvg": 0,
+    "cumEnd": 77006
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-08",
+    "todayNet": 133.17,
+    "yesterdayNet": 128.31,
+    "consumption": 4.86,
+    "fwdAvg": 133.17,
+    "revAvg": 0,
+    "cumEnd": 77072.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-09",
+    "todayNet": 112.38,
+    "yesterdayNet": 133.17,
+    "consumption": -20.79,
+    "fwdAvg": 115.03,
+    "revAvg": -2.65,
+    "cumEnd": 77128.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-10",
+    "todayNet": 112.82,
+    "yesterdayNet": 112.38,
+    "consumption": 0.44,
+    "fwdAvg": 112.82,
+    "revAvg": 0,
+    "cumEnd": 77185.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-11",
+    "todayNet": 122.88,
+    "yesterdayNet": 112.82,
+    "consumption": 10.06,
+    "fwdAvg": 122.88,
+    "revAvg": 0,
+    "cumEnd": 77246.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-12",
+    "todayNet": 111.79,
+    "yesterdayNet": 122.88,
+    "consumption": -11.09,
+    "fwdAvg": 111.79,
+    "revAvg": 0,
+    "cumEnd": 77302.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-13",
+    "todayNet": 110.62,
+    "yesterdayNet": 111.79,
+    "consumption": -1.17,
+    "fwdAvg": 113.02,
+    "revAvg": -2.4,
+    "cumEnd": 77357.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-14",
+    "todayNet": 123.44,
+    "yesterdayNet": 110.62,
+    "consumption": 12.82,
+    "fwdAvg": 123.44,
+    "revAvg": 0,
+    "cumEnd": 77419.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-15",
+    "todayNet": 116.48,
+    "yesterdayNet": 123.44,
+    "consumption": -6.96,
+    "fwdAvg": 116.48,
+    "revAvg": 0,
+    "cumEnd": 77477.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-16",
+    "todayNet": 120.49,
+    "yesterdayNet": 116.48,
+    "consumption": 4.01,
+    "fwdAvg": 120.49,
+    "revAvg": 0,
+    "cumEnd": 77538.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-17",
+    "todayNet": 114.81,
+    "yesterdayNet": 120.49,
+    "consumption": -5.68,
+    "fwdAvg": 114.81,
+    "revAvg": 0,
+    "cumEnd": 77595.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-18",
+    "todayNet": 120.4,
+    "yesterdayNet": 114.81,
+    "consumption": 5.59,
+    "fwdAvg": 120.4,
+    "revAvg": 0,
+    "cumEnd": 77655.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-19",
+    "todayNet": 119.39,
+    "yesterdayNet": 120.4,
+    "consumption": -1.01,
+    "fwdAvg": 119.39,
+    "revAvg": 0,
+    "cumEnd": 77715.4
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-20",
+    "todayNet": 121.72,
+    "yesterdayNet": 119.39,
+    "consumption": 2.33,
+    "fwdAvg": 121.72,
+    "revAvg": 0,
+    "cumEnd": 77776.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-21",
+    "todayNet": 124.02,
+    "yesterdayNet": 121.72,
+    "consumption": 2.3,
+    "fwdAvg": 124.02,
+    "revAvg": 0,
+    "cumEnd": 77838.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-22",
+    "todayNet": 132.61,
+    "yesterdayNet": 124.02,
+    "consumption": 8.59,
+    "fwdAvg": 134.77,
+    "revAvg": -2.16,
+    "cumEnd": 77904.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-23",
+    "todayNet": 120.46,
+    "yesterdayNet": 132.61,
+    "consumption": -12.15,
+    "fwdAvg": 125.44,
+    "revAvg": -4.98,
+    "cumEnd": 77964.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-24",
+    "todayNet": 118.38,
+    "yesterdayNet": 120.46,
+    "consumption": -2.08,
+    "fwdAvg": 118.38,
+    "revAvg": 0,
+    "cumEnd": 78024
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-25",
+    "todayNet": 134.41,
+    "yesterdayNet": 118.38,
+    "consumption": 16.03,
+    "fwdAvg": 134.41,
+    "revAvg": 0,
+    "cumEnd": 78091.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-26",
+    "todayNet": 122.28,
+    "yesterdayNet": 134.41,
+    "consumption": -12.13,
+    "fwdAvg": 122.28,
+    "revAvg": 0,
+    "cumEnd": 78152.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-27",
+    "todayNet": 124.32,
+    "yesterdayNet": 122.28,
+    "consumption": 2.04,
+    "fwdAvg": 124.32,
+    "revAvg": 0,
+    "cumEnd": 78214.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-28",
+    "todayNet": 117.01,
+    "yesterdayNet": 124.32,
+    "consumption": -7.31,
+    "fwdAvg": 117.01,
+    "revAvg": 0,
+    "cumEnd": 78273
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-29",
+    "todayNet": 135.65,
+    "yesterdayNet": 117.01,
+    "consumption": 18.64,
+    "fwdAvg": 135.65,
+    "revAvg": 0,
+    "cumEnd": 78340.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-04-30",
+    "todayNet": 134.71,
+    "yesterdayNet": 135.65,
+    "consumption": -0.94,
+    "fwdAvg": 134.71,
+    "revAvg": 0,
+    "cumEnd": 78408.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-01",
+    "todayNet": 120.24,
+    "yesterdayNet": 134.71,
+    "consumption": -14.47,
+    "fwdAvg": 120.24,
+    "revAvg": 0,
+    "cumEnd": 78468.3
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-02",
+    "todayNet": 121.8,
+    "yesterdayNet": 120.24,
+    "consumption": 1.56,
+    "fwdAvg": 121.8,
+    "revAvg": 0,
+    "cumEnd": 78529.2
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-03",
+    "todayNet": 129.81,
+    "yesterdayNet": 121.8,
+    "consumption": 8.01,
+    "fwdAvg": 129.81,
+    "revAvg": 0,
+    "cumEnd": 78594.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-04",
+    "todayNet": 111.22,
+    "yesterdayNet": 129.81,
+    "consumption": -18.59,
+    "fwdAvg": 111.22,
+    "revAvg": 0,
+    "cumEnd": 78649.7
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-05",
+    "todayNet": 117.78,
+    "yesterdayNet": 111.22,
+    "consumption": 6.56,
+    "fwdAvg": 117.78,
+    "revAvg": 0,
+    "cumEnd": 78708.6
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-06",
+    "todayNet": 129.8,
+    "yesterdayNet": 117.78,
+    "consumption": 12.02,
+    "fwdAvg": 129.8,
+    "revAvg": 0,
+    "cumEnd": 78773.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-07",
+    "todayNet": 133.26,
+    "yesterdayNet": 129.8,
+    "consumption": 3.46,
+    "fwdAvg": 133.26,
+    "revAvg": 0,
+    "cumEnd": 78840.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-08",
+    "todayNet": 127.65,
+    "yesterdayNet": 133.26,
+    "consumption": -5.61,
+    "fwdAvg": 127.65,
+    "revAvg": 0,
+    "cumEnd": 78903.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-09",
+    "todayNet": 131.11,
+    "yesterdayNet": 127.65,
+    "consumption": 3.46,
+    "fwdAvg": 131.11,
+    "revAvg": 0,
+    "cumEnd": 78969.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-10",
+    "todayNet": 118.62,
+    "yesterdayNet": 131.11,
+    "consumption": -12.49,
+    "fwdAvg": 118.62,
+    "revAvg": 0,
+    "cumEnd": 79028.8
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-11",
+    "todayNet": 132.11,
+    "yesterdayNet": 118.62,
+    "consumption": 13.49,
+    "fwdAvg": 132.11,
+    "revAvg": 0,
+    "cumEnd": 79094.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-12",
+    "todayNet": 127.37,
+    "yesterdayNet": 132.11,
+    "consumption": -4.74,
+    "fwdAvg": 127.37,
+    "revAvg": 0,
+    "cumEnd": 79158.5
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-13",
+    "todayNet": 126.81,
+    "yesterdayNet": 127.37,
+    "consumption": -0.56,
+    "fwdAvg": 126.81,
+    "revAvg": 0,
+    "cumEnd": 79221.9
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-14",
+    "todayNet": 122.38,
+    "yesterdayNet": 126.81,
+    "consumption": -4.43,
+    "fwdAvg": 122.38,
+    "revAvg": 0,
+    "cumEnd": 79283.1
+  },
+  {
+    "meterId": "FM-07",
+    "date": "2026-05-15",
+    "todayNet": 113.17,
+    "yesterdayNet": 122.38,
+    "consumption": -9.21,
+    "fwdAvg": 113.17,
+    "revAvg": 0,
+    "cumEnd": 79339.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-15",
+    "todayNet": 122.06,
+    "yesterdayNet": 127.43,
+    "consumption": -5.37,
+    "fwdAvg": 122.06,
+    "revAvg": 0,
+    "cumEnd": 78661
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-16",
+    "todayNet": 118.62,
+    "yesterdayNet": 122.06,
+    "consumption": -3.44,
+    "fwdAvg": 118.62,
+    "revAvg": 0,
+    "cumEnd": 78720.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-17",
+    "todayNet": 116.73,
+    "yesterdayNet": 118.62,
+    "consumption": -1.89,
+    "fwdAvg": 116.73,
+    "revAvg": 0,
+    "cumEnd": 78778.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-18",
+    "todayNet": 129.65,
+    "yesterdayNet": 116.73,
+    "consumption": 12.92,
+    "fwdAvg": 129.65,
+    "revAvg": 0,
+    "cumEnd": 78843.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-19",
+    "todayNet": 126.49,
+    "yesterdayNet": 129.65,
+    "consumption": -3.16,
+    "fwdAvg": 126.49,
+    "revAvg": 0,
+    "cumEnd": 78906.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-20",
+    "todayNet": 116.92,
+    "yesterdayNet": 126.49,
+    "consumption": -9.57,
+    "fwdAvg": 116.92,
+    "revAvg": 0,
+    "cumEnd": 78965.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-21",
+    "todayNet": 133.17,
+    "yesterdayNet": 116.92,
+    "consumption": 16.25,
+    "fwdAvg": 137.78,
+    "revAvg": -4.61,
+    "cumEnd": 79031.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-22",
+    "todayNet": 130.57,
+    "yesterdayNet": 133.17,
+    "consumption": -2.6,
+    "fwdAvg": 130.57,
+    "revAvg": 0,
+    "cumEnd": 79097.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-23",
+    "todayNet": 139.56,
+    "yesterdayNet": 130.57,
+    "consumption": 8.99,
+    "fwdAvg": 139.56,
+    "revAvg": 0,
+    "cumEnd": 79166.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-24",
+    "todayNet": 140.4,
+    "yesterdayNet": 139.56,
+    "consumption": 0.84,
+    "fwdAvg": 140.4,
+    "revAvg": 0,
+    "cumEnd": 79237.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-25",
+    "todayNet": 132.57,
+    "yesterdayNet": 140.4,
+    "consumption": -7.83,
+    "fwdAvg": 135.32,
+    "revAvg": -2.75,
+    "cumEnd": 79303.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-26",
+    "todayNet": 116.41,
+    "yesterdayNet": 132.57,
+    "consumption": -16.16,
+    "fwdAvg": 116.41,
+    "revAvg": 0,
+    "cumEnd": 79361.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-27",
+    "todayNet": 140.59,
+    "yesterdayNet": 116.41,
+    "consumption": 24.18,
+    "fwdAvg": 140.59,
+    "revAvg": 0,
+    "cumEnd": 79431.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-02-28",
+    "todayNet": 128.22,
+    "yesterdayNet": 140.59,
+    "consumption": -12.37,
+    "fwdAvg": 128.22,
+    "revAvg": 0,
+    "cumEnd": 79496
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-01",
+    "todayNet": 122.88,
+    "yesterdayNet": 128.22,
+    "consumption": -5.34,
+    "fwdAvg": 122.88,
+    "revAvg": 0,
+    "cumEnd": 79557.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-02",
+    "todayNet": 131.98,
+    "yesterdayNet": 122.88,
+    "consumption": 9.1,
+    "fwdAvg": 131.98,
+    "revAvg": 0,
+    "cumEnd": 79623.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-03",
+    "todayNet": 114.62,
+    "yesterdayNet": 131.98,
+    "consumption": -17.36,
+    "fwdAvg": 118.52,
+    "revAvg": -3.89,
+    "cumEnd": 79680.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-04",
+    "todayNet": 118.36,
+    "yesterdayNet": 114.62,
+    "consumption": 3.74,
+    "fwdAvg": 118.36,
+    "revAvg": 0,
+    "cumEnd": 79739.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-05",
+    "todayNet": 130.76,
+    "yesterdayNet": 118.36,
+    "consumption": 12.4,
+    "fwdAvg": 130.76,
+    "revAvg": 0,
+    "cumEnd": 79805.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-06",
+    "todayNet": 130.01,
+    "yesterdayNet": 130.76,
+    "consumption": -0.75,
+    "fwdAvg": 130.01,
+    "revAvg": 0,
+    "cumEnd": 79870.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-07",
+    "todayNet": 118.11,
+    "yesterdayNet": 130.01,
+    "consumption": -11.9,
+    "fwdAvg": 119.65,
+    "revAvg": -1.53,
+    "cumEnd": 79929.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-08",
+    "todayNet": 139.64,
+    "yesterdayNet": 118.11,
+    "consumption": 21.53,
+    "fwdAvg": 139.64,
+    "revAvg": 0,
+    "cumEnd": 79999.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-09",
+    "todayNet": 120.38,
+    "yesterdayNet": 139.64,
+    "consumption": -19.26,
+    "fwdAvg": 125.34,
+    "revAvg": -4.96,
+    "cumEnd": 80059.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-10",
+    "todayNet": 124.42,
+    "yesterdayNet": 120.38,
+    "consumption": 4.04,
+    "fwdAvg": 124.42,
+    "revAvg": 0,
+    "cumEnd": 80121.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-11",
+    "todayNet": 135.44,
+    "yesterdayNet": 124.42,
+    "consumption": 11.02,
+    "fwdAvg": 135.44,
+    "revAvg": 0,
+    "cumEnd": 80189.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-12",
+    "todayNet": 118.07,
+    "yesterdayNet": 135.44,
+    "consumption": -17.37,
+    "fwdAvg": 118.07,
+    "revAvg": 0,
+    "cumEnd": 80248.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-13",
+    "todayNet": 122.96,
+    "yesterdayNet": 118.07,
+    "consumption": 4.89,
+    "fwdAvg": 122.96,
+    "revAvg": 0,
+    "cumEnd": 80309.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-14",
+    "todayNet": 124.84,
+    "yesterdayNet": 122.96,
+    "consumption": 1.88,
+    "fwdAvg": 124.84,
+    "revAvg": 0,
+    "cumEnd": 80372.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-15",
+    "todayNet": 118.74,
+    "yesterdayNet": 124.84,
+    "consumption": -6.1,
+    "fwdAvg": 118.74,
+    "revAvg": 0,
+    "cumEnd": 80431.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-16",
+    "todayNet": 116.59,
+    "yesterdayNet": 118.74,
+    "consumption": -2.15,
+    "fwdAvg": 116.59,
+    "revAvg": 0,
+    "cumEnd": 80489.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-17",
+    "todayNet": 131.23,
+    "yesterdayNet": 116.59,
+    "consumption": 14.64,
+    "fwdAvg": 131.23,
+    "revAvg": 0,
+    "cumEnd": 80555.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-18",
+    "todayNet": 134.55,
+    "yesterdayNet": 131.23,
+    "consumption": 3.32,
+    "fwdAvg": 134.55,
+    "revAvg": 0,
+    "cumEnd": 80622.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-19",
+    "todayNet": 115.8,
+    "yesterdayNet": 134.55,
+    "consumption": -18.75,
+    "fwdAvg": 119.35,
+    "revAvg": -3.56,
+    "cumEnd": 80680.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-20",
+    "todayNet": 120.04,
+    "yesterdayNet": 115.8,
+    "consumption": 4.24,
+    "fwdAvg": 120.04,
+    "revAvg": 0,
+    "cumEnd": 80740.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-21",
+    "todayNet": 120.89,
+    "yesterdayNet": 120.04,
+    "consumption": 0.85,
+    "fwdAvg": 122.43,
+    "revAvg": -1.54,
+    "cumEnd": 80801.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-22",
+    "todayNet": 120.22,
+    "yesterdayNet": 120.89,
+    "consumption": -0.67,
+    "fwdAvg": 123.22,
+    "revAvg": -2.99,
+    "cumEnd": 80861.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-23",
+    "todayNet": 123.45,
+    "yesterdayNet": 120.22,
+    "consumption": 3.23,
+    "fwdAvg": 123.45,
+    "revAvg": 0,
+    "cumEnd": 80923
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-24",
+    "todayNet": 121.19,
+    "yesterdayNet": 123.45,
+    "consumption": -2.26,
+    "fwdAvg": 121.19,
+    "revAvg": 0,
+    "cumEnd": 80983.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-25",
+    "todayNet": 116.39,
+    "yesterdayNet": 121.19,
+    "consumption": -4.8,
+    "fwdAvg": 116.39,
+    "revAvg": 0,
+    "cumEnd": 81041.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-26",
+    "todayNet": 126.56,
+    "yesterdayNet": 116.39,
+    "consumption": 10.17,
+    "fwdAvg": 126.56,
+    "revAvg": 0,
+    "cumEnd": 81105
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-27",
+    "todayNet": 128.46,
+    "yesterdayNet": 126.56,
+    "consumption": 1.9,
+    "fwdAvg": 128.46,
+    "revAvg": 0,
+    "cumEnd": 81169.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-28",
+    "todayNet": 137.79,
+    "yesterdayNet": 128.46,
+    "consumption": 9.33,
+    "fwdAvg": 137.79,
+    "revAvg": 0,
+    "cumEnd": 81238.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-29",
+    "todayNet": 133.34,
+    "yesterdayNet": 137.79,
+    "consumption": -4.45,
+    "fwdAvg": 133.82,
+    "revAvg": -0.48,
+    "cumEnd": 81304.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-30",
+    "todayNet": 129.22,
+    "yesterdayNet": 133.34,
+    "consumption": -4.12,
+    "fwdAvg": 129.22,
+    "revAvg": 0,
+    "cumEnd": 81369.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-03-31",
+    "todayNet": 120.83,
+    "yesterdayNet": 129.22,
+    "consumption": -8.39,
+    "fwdAvg": 120.83,
+    "revAvg": 0,
+    "cumEnd": 81429.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-01",
+    "todayNet": 138.24,
+    "yesterdayNet": 120.83,
+    "consumption": 17.41,
+    "fwdAvg": 138.24,
+    "revAvg": 0,
+    "cumEnd": 81499
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-02",
+    "todayNet": 127.02,
+    "yesterdayNet": 138.24,
+    "consumption": -11.22,
+    "fwdAvg": 131.83,
+    "revAvg": -4.81,
+    "cumEnd": 81562.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-03",
+    "todayNet": 117.25,
+    "yesterdayNet": 127.02,
+    "consumption": -9.77,
+    "fwdAvg": 121.83,
+    "revAvg": -4.58,
+    "cumEnd": 81621.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-04",
+    "todayNet": 119.69,
+    "yesterdayNet": 117.25,
+    "consumption": 2.44,
+    "fwdAvg": 119.69,
+    "revAvg": 0,
+    "cumEnd": 81681
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-05",
+    "todayNet": 135.91,
+    "yesterdayNet": 119.69,
+    "consumption": 16.22,
+    "fwdAvg": 135.91,
+    "revAvg": 0,
+    "cumEnd": 81748.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-06",
+    "todayNet": 119.18,
+    "yesterdayNet": 135.91,
+    "consumption": -16.73,
+    "fwdAvg": 119.18,
+    "revAvg": 0,
+    "cumEnd": 81808.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-07",
+    "todayNet": 127.12,
+    "yesterdayNet": 119.18,
+    "consumption": 7.94,
+    "fwdAvg": 127.12,
+    "revAvg": 0,
+    "cumEnd": 81872.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-08",
+    "todayNet": 133.09,
+    "yesterdayNet": 127.12,
+    "consumption": 5.97,
+    "fwdAvg": 133.24,
+    "revAvg": -0.16,
+    "cumEnd": 81938.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-09",
+    "todayNet": 125.9,
+    "yesterdayNet": 133.09,
+    "consumption": -7.19,
+    "fwdAvg": 125.9,
+    "revAvg": 0,
+    "cumEnd": 82001.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-10",
+    "todayNet": 132.51,
+    "yesterdayNet": 125.9,
+    "consumption": 6.61,
+    "fwdAvg": 132.51,
+    "revAvg": 0,
+    "cumEnd": 82067.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-11",
+    "todayNet": 135.69,
+    "yesterdayNet": 132.51,
+    "consumption": 3.18,
+    "fwdAvg": 135.69,
+    "revAvg": 0,
+    "cumEnd": 82135.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-12",
+    "todayNet": 122.34,
+    "yesterdayNet": 135.69,
+    "consumption": -13.35,
+    "fwdAvg": 122.34,
+    "revAvg": 0,
+    "cumEnd": 82196.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-13",
+    "todayNet": 135.15,
+    "yesterdayNet": 122.34,
+    "consumption": 12.81,
+    "fwdAvg": 135.15,
+    "revAvg": 0,
+    "cumEnd": 82264.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-14",
+    "todayNet": 117.21,
+    "yesterdayNet": 135.15,
+    "consumption": -17.94,
+    "fwdAvg": 117.21,
+    "revAvg": 0,
+    "cumEnd": 82323
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-15",
+    "todayNet": 117.53,
+    "yesterdayNet": 117.21,
+    "consumption": 0.32,
+    "fwdAvg": 121.04,
+    "revAvg": -3.51,
+    "cumEnd": 82381.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-16",
+    "todayNet": 136.03,
+    "yesterdayNet": 117.53,
+    "consumption": 18.5,
+    "fwdAvg": 136.03,
+    "revAvg": 0,
+    "cumEnd": 82449.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-17",
+    "todayNet": 129.24,
+    "yesterdayNet": 136.03,
+    "consumption": -6.79,
+    "fwdAvg": 129.24,
+    "revAvg": 0,
+    "cumEnd": 82514.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-18",
+    "todayNet": 136.24,
+    "yesterdayNet": 129.24,
+    "consumption": 7,
+    "fwdAvg": 140.8,
+    "revAvg": -4.55,
+    "cumEnd": 82582.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-19",
+    "todayNet": 140.22,
+    "yesterdayNet": 136.24,
+    "consumption": 3.98,
+    "fwdAvg": 140.75,
+    "revAvg": -0.54,
+    "cumEnd": 82652.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-20",
+    "todayNet": 124.08,
+    "yesterdayNet": 140.22,
+    "consumption": -16.14,
+    "fwdAvg": 124.08,
+    "revAvg": 0,
+    "cumEnd": 82714.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-21",
+    "todayNet": 122.6,
+    "yesterdayNet": 124.08,
+    "consumption": -1.48,
+    "fwdAvg": 122.6,
+    "revAvg": 0,
+    "cumEnd": 82776
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-22",
+    "todayNet": 124.88,
+    "yesterdayNet": 122.6,
+    "consumption": 2.28,
+    "fwdAvg": 124.88,
+    "revAvg": 0,
+    "cumEnd": 82838.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-23",
+    "todayNet": 124.38,
+    "yesterdayNet": 124.88,
+    "consumption": -0.5,
+    "fwdAvg": 124.38,
+    "revAvg": 0,
+    "cumEnd": 82900.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-24",
+    "todayNet": 131.91,
+    "yesterdayNet": 124.38,
+    "consumption": 7.53,
+    "fwdAvg": 131.91,
+    "revAvg": 0,
+    "cumEnd": 82966.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-25",
+    "todayNet": 121.26,
+    "yesterdayNet": 131.91,
+    "consumption": -10.65,
+    "fwdAvg": 121.26,
+    "revAvg": 0,
+    "cumEnd": 83027.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-26",
+    "todayNet": 128.43,
+    "yesterdayNet": 121.26,
+    "consumption": 7.17,
+    "fwdAvg": 128.43,
+    "revAvg": 0,
+    "cumEnd": 83091.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-27",
+    "todayNet": 124.52,
+    "yesterdayNet": 128.43,
+    "consumption": -3.91,
+    "fwdAvg": 128.53,
+    "revAvg": -4.01,
+    "cumEnd": 83153.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-28",
+    "todayNet": 129.73,
+    "yesterdayNet": 124.52,
+    "consumption": 5.21,
+    "fwdAvg": 129.73,
+    "revAvg": 0,
+    "cumEnd": 83218.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-29",
+    "todayNet": 140.11,
+    "yesterdayNet": 129.73,
+    "consumption": 10.38,
+    "fwdAvg": 140.11,
+    "revAvg": 0,
+    "cumEnd": 83288.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-04-30",
+    "todayNet": 117.03,
+    "yesterdayNet": 140.11,
+    "consumption": -23.08,
+    "fwdAvg": 117.03,
+    "revAvg": 0,
+    "cumEnd": 83347.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-01",
+    "todayNet": 131.93,
+    "yesterdayNet": 117.03,
+    "consumption": 14.9,
+    "fwdAvg": 135.21,
+    "revAvg": -3.29,
+    "cumEnd": 83413.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-02",
+    "todayNet": 124.82,
+    "yesterdayNet": 131.93,
+    "consumption": -7.11,
+    "fwdAvg": 124.82,
+    "revAvg": 0,
+    "cumEnd": 83475.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-03",
+    "todayNet": 137.77,
+    "yesterdayNet": 124.82,
+    "consumption": 12.95,
+    "fwdAvg": 137.77,
+    "revAvg": 0,
+    "cumEnd": 83544.4
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-04",
+    "todayNet": 137.42,
+    "yesterdayNet": 137.77,
+    "consumption": -0.35,
+    "fwdAvg": 137.42,
+    "revAvg": 0,
+    "cumEnd": 83613.1
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-05",
+    "todayNet": 118.9,
+    "yesterdayNet": 137.42,
+    "consumption": -18.52,
+    "fwdAvg": 118.9,
+    "revAvg": 0,
+    "cumEnd": 83672.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-06",
+    "todayNet": 121.33,
+    "yesterdayNet": 118.9,
+    "consumption": 2.43,
+    "fwdAvg": 121.33,
+    "revAvg": 0,
+    "cumEnd": 83733.2
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-07",
+    "todayNet": 121.21,
+    "yesterdayNet": 121.33,
+    "consumption": -0.12,
+    "fwdAvg": 121.21,
+    "revAvg": 0,
+    "cumEnd": 83793.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-08",
+    "todayNet": 137.49,
+    "yesterdayNet": 121.21,
+    "consumption": 16.28,
+    "fwdAvg": 137.49,
+    "revAvg": 0,
+    "cumEnd": 83862.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-09",
+    "todayNet": 129.53,
+    "yesterdayNet": 137.49,
+    "consumption": -7.96,
+    "fwdAvg": 132.21,
+    "revAvg": -2.68,
+    "cumEnd": 83927.3
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-10",
+    "todayNet": 117.1,
+    "yesterdayNet": 129.53,
+    "consumption": -12.43,
+    "fwdAvg": 117.1,
+    "revAvg": 0,
+    "cumEnd": 83985.9
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-11",
+    "todayNet": 131.86,
+    "yesterdayNet": 117.1,
+    "consumption": 14.76,
+    "fwdAvg": 131.86,
+    "revAvg": 0,
+    "cumEnd": 84051.8
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-12",
+    "todayNet": 135.6,
+    "yesterdayNet": 131.86,
+    "consumption": 3.74,
+    "fwdAvg": 140.42,
+    "revAvg": -4.82,
+    "cumEnd": 84119.6
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-13",
+    "todayNet": 120.33,
+    "yesterdayNet": 135.6,
+    "consumption": -15.27,
+    "fwdAvg": 120.33,
+    "revAvg": 0,
+    "cumEnd": 84179.7
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-14",
+    "todayNet": 131.59,
+    "yesterdayNet": 120.33,
+    "consumption": 11.26,
+    "fwdAvg": 131.59,
+    "revAvg": 0,
+    "cumEnd": 84245.5
+  },
+  {
+    "meterId": "FM-08",
+    "date": "2026-05-15",
+    "todayNet": 128.94,
+    "yesterdayNet": 131.59,
+    "consumption": -2.65,
+    "fwdAvg": 128.94,
+    "revAvg": 0,
+    "cumEnd": 84310
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-15",
+    "todayNet": 140.79,
+    "yesterdayNet": 131.32,
+    "consumption": 9.47,
+    "fwdAvg": 141.52,
+    "revAvg": -0.73,
+    "cumEnd": 83470.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-16",
+    "todayNet": 128.67,
+    "yesterdayNet": 140.79,
+    "consumption": -12.12,
+    "fwdAvg": 128.67,
+    "revAvg": 0,
+    "cumEnd": 83534.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-17",
+    "todayNet": 129.34,
+    "yesterdayNet": 128.67,
+    "consumption": 0.67,
+    "fwdAvg": 131.9,
+    "revAvg": -2.56,
+    "cumEnd": 83599.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-18",
+    "todayNet": 135.28,
+    "yesterdayNet": 129.34,
+    "consumption": 5.94,
+    "fwdAvg": 135.28,
+    "revAvg": 0,
+    "cumEnd": 83667
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-19",
+    "todayNet": 126.91,
+    "yesterdayNet": 135.28,
+    "consumption": -8.37,
+    "fwdAvg": 126.91,
+    "revAvg": 0,
+    "cumEnd": 83730.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-20",
+    "todayNet": 141.1,
+    "yesterdayNet": 126.91,
+    "consumption": 14.19,
+    "fwdAvg": 141.1,
+    "revAvg": 0,
+    "cumEnd": 83801
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-21",
+    "todayNet": 131.86,
+    "yesterdayNet": 141.1,
+    "consumption": -9.24,
+    "fwdAvg": 131.86,
+    "revAvg": 0,
+    "cumEnd": 83867
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-22",
+    "todayNet": 127.18,
+    "yesterdayNet": 131.86,
+    "consumption": -4.68,
+    "fwdAvg": 127.18,
+    "revAvg": 0,
+    "cumEnd": 83930.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-23",
+    "todayNet": 145.03,
+    "yesterdayNet": 127.18,
+    "consumption": 17.85,
+    "fwdAvg": 145.03,
+    "revAvg": 0,
+    "cumEnd": 84003.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-24",
+    "todayNet": 120.81,
+    "yesterdayNet": 145.03,
+    "consumption": -24.22,
+    "fwdAvg": 120.81,
+    "revAvg": 0,
+    "cumEnd": 84063.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-25",
+    "todayNet": 134.99,
+    "yesterdayNet": 120.81,
+    "consumption": 14.18,
+    "fwdAvg": 134.99,
+    "revAvg": 0,
+    "cumEnd": 84131
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-26",
+    "todayNet": 129.3,
+    "yesterdayNet": 134.99,
+    "consumption": -5.69,
+    "fwdAvg": 129.3,
+    "revAvg": 0,
+    "cumEnd": 84195.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-27",
+    "todayNet": 119.48,
+    "yesterdayNet": 129.3,
+    "consumption": -9.82,
+    "fwdAvg": 123.95,
+    "revAvg": -4.47,
+    "cumEnd": 84255.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-02-28",
+    "todayNet": 137.33,
+    "yesterdayNet": 119.48,
+    "consumption": 17.85,
+    "fwdAvg": 137.33,
+    "revAvg": 0,
+    "cumEnd": 84324
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-01",
+    "todayNet": 128.84,
+    "yesterdayNet": 137.33,
+    "consumption": -8.49,
+    "fwdAvg": 128.84,
+    "revAvg": 0,
+    "cumEnd": 84388.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-02",
+    "todayNet": 128.51,
+    "yesterdayNet": 128.84,
+    "consumption": -0.33,
+    "fwdAvg": 128.51,
+    "revAvg": 0,
+    "cumEnd": 84452.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-03",
+    "todayNet": 127.88,
+    "yesterdayNet": 128.51,
+    "consumption": -0.63,
+    "fwdAvg": 130.18,
+    "revAvg": -2.3,
+    "cumEnd": 84516.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-04",
+    "todayNet": 137.97,
+    "yesterdayNet": 127.88,
+    "consumption": 10.09,
+    "fwdAvg": 137.97,
+    "revAvg": 0,
+    "cumEnd": 84585.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-05",
+    "todayNet": 122.87,
+    "yesterdayNet": 137.97,
+    "consumption": -15.1,
+    "fwdAvg": 127.55,
+    "revAvg": -4.67,
+    "cumEnd": 84647.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-06",
+    "todayNet": 127.46,
+    "yesterdayNet": 122.87,
+    "consumption": 4.59,
+    "fwdAvg": 127.46,
+    "revAvg": 0,
+    "cumEnd": 84710.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-07",
+    "todayNet": 124.99,
+    "yesterdayNet": 127.46,
+    "consumption": -2.47,
+    "fwdAvg": 124.99,
+    "revAvg": 0,
+    "cumEnd": 84773.3
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-08",
+    "todayNet": 126.99,
+    "yesterdayNet": 124.99,
+    "consumption": 2,
+    "fwdAvg": 126.99,
+    "revAvg": 0,
+    "cumEnd": 84836.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-09",
+    "todayNet": 127.15,
+    "yesterdayNet": 126.99,
+    "consumption": 0.16,
+    "fwdAvg": 127.15,
+    "revAvg": 0,
+    "cumEnd": 84900.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-10",
+    "todayNet": 133.49,
+    "yesterdayNet": 127.15,
+    "consumption": 6.34,
+    "fwdAvg": 133.49,
+    "revAvg": 0,
+    "cumEnd": 84967.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-11",
+    "todayNet": 129.87,
+    "yesterdayNet": 133.49,
+    "consumption": -3.62,
+    "fwdAvg": 129.87,
+    "revAvg": 0,
+    "cumEnd": 85032
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-12",
+    "todayNet": 125.53,
+    "yesterdayNet": 129.87,
+    "consumption": -4.34,
+    "fwdAvg": 125.53,
+    "revAvg": 0,
+    "cumEnd": 85094.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-13",
+    "todayNet": 124.23,
+    "yesterdayNet": 125.53,
+    "consumption": -1.3,
+    "fwdAvg": 124.23,
+    "revAvg": 0,
+    "cumEnd": 85156.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-14",
+    "todayNet": 138.32,
+    "yesterdayNet": 124.23,
+    "consumption": 14.09,
+    "fwdAvg": 138.32,
+    "revAvg": 0,
+    "cumEnd": 85226.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-15",
+    "todayNet": 136.11,
+    "yesterdayNet": 138.32,
+    "consumption": -2.21,
+    "fwdAvg": 136.11,
+    "revAvg": 0,
+    "cumEnd": 85294.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-16",
+    "todayNet": 132.13,
+    "yesterdayNet": 136.11,
+    "consumption": -3.98,
+    "fwdAvg": 132.13,
+    "revAvg": 0,
+    "cumEnd": 85360.2
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-17",
+    "todayNet": 129.65,
+    "yesterdayNet": 132.13,
+    "consumption": -2.48,
+    "fwdAvg": 129.65,
+    "revAvg": 0,
+    "cumEnd": 85425
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-18",
+    "todayNet": 137.89,
+    "yesterdayNet": 129.65,
+    "consumption": 8.24,
+    "fwdAvg": 137.89,
+    "revAvg": 0,
+    "cumEnd": 85494
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-19",
+    "todayNet": 128.24,
+    "yesterdayNet": 137.89,
+    "consumption": -9.65,
+    "fwdAvg": 128.24,
+    "revAvg": 0,
+    "cumEnd": 85558.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-20",
+    "todayNet": 131.1,
+    "yesterdayNet": 128.24,
+    "consumption": 2.86,
+    "fwdAvg": 131.1,
+    "revAvg": 0,
+    "cumEnd": 85623.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-21",
+    "todayNet": 123.8,
+    "yesterdayNet": 131.1,
+    "consumption": -7.3,
+    "fwdAvg": 123.8,
+    "revAvg": 0,
+    "cumEnd": 85685.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-22",
+    "todayNet": 132.53,
+    "yesterdayNet": 123.8,
+    "consumption": 8.73,
+    "fwdAvg": 134.59,
+    "revAvg": -2.05,
+    "cumEnd": 85751.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-23",
+    "todayNet": 142.55,
+    "yesterdayNet": 132.53,
+    "consumption": 10.02,
+    "fwdAvg": 142.55,
+    "revAvg": 0,
+    "cumEnd": 85823.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-24",
+    "todayNet": 142.56,
+    "yesterdayNet": 142.55,
+    "consumption": 0.01,
+    "fwdAvg": 142.56,
+    "revAvg": 0,
+    "cumEnd": 85894.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-25",
+    "todayNet": 138.58,
+    "yesterdayNet": 142.56,
+    "consumption": -3.98,
+    "fwdAvg": 138.58,
+    "revAvg": 0,
+    "cumEnd": 85963.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-26",
+    "todayNet": 132.39,
+    "yesterdayNet": 138.58,
+    "consumption": -6.19,
+    "fwdAvg": 132.39,
+    "revAvg": 0,
+    "cumEnd": 86029.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-27",
+    "todayNet": 135.75,
+    "yesterdayNet": 132.39,
+    "consumption": 3.36,
+    "fwdAvg": 135.75,
+    "revAvg": 0,
+    "cumEnd": 86097.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-28",
+    "todayNet": 124.59,
+    "yesterdayNet": 135.75,
+    "consumption": -11.16,
+    "fwdAvg": 124.59,
+    "revAvg": 0,
+    "cumEnd": 86160
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-29",
+    "todayNet": 141.63,
+    "yesterdayNet": 124.59,
+    "consumption": 17.04,
+    "fwdAvg": 141.63,
+    "revAvg": 0,
+    "cumEnd": 86230.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-30",
+    "todayNet": 124.49,
+    "yesterdayNet": 141.63,
+    "consumption": -17.14,
+    "fwdAvg": 124.49,
+    "revAvg": 0,
+    "cumEnd": 86293.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-03-31",
+    "todayNet": 131.05,
+    "yesterdayNet": 124.49,
+    "consumption": 6.56,
+    "fwdAvg": 131.05,
+    "revAvg": 0,
+    "cumEnd": 86358.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-01",
+    "todayNet": 141.71,
+    "yesterdayNet": 131.05,
+    "consumption": 10.66,
+    "fwdAvg": 143.78,
+    "revAvg": -2.07,
+    "cumEnd": 86429.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-02",
+    "todayNet": 119.51,
+    "yesterdayNet": 141.71,
+    "consumption": -22.2,
+    "fwdAvg": 123.51,
+    "revAvg": -4,
+    "cumEnd": 86489.2
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-03",
+    "todayNet": 140.67,
+    "yesterdayNet": 119.51,
+    "consumption": 21.16,
+    "fwdAvg": 140.67,
+    "revAvg": 0,
+    "cumEnd": 86559.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-04",
+    "todayNet": 127.01,
+    "yesterdayNet": 140.67,
+    "consumption": -13.66,
+    "fwdAvg": 127.01,
+    "revAvg": 0,
+    "cumEnd": 86623.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-05",
+    "todayNet": 128.98,
+    "yesterdayNet": 127.01,
+    "consumption": 1.97,
+    "fwdAvg": 128.98,
+    "revAvg": 0,
+    "cumEnd": 86687.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-06",
+    "todayNet": 137.96,
+    "yesterdayNet": 128.98,
+    "consumption": 8.98,
+    "fwdAvg": 137.96,
+    "revAvg": 0,
+    "cumEnd": 86756.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-07",
+    "todayNet": 120.69,
+    "yesterdayNet": 137.96,
+    "consumption": -17.27,
+    "fwdAvg": 120.69,
+    "revAvg": 0,
+    "cumEnd": 86816.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-08",
+    "todayNet": 142.14,
+    "yesterdayNet": 120.69,
+    "consumption": 21.45,
+    "fwdAvg": 142.14,
+    "revAvg": 0,
+    "cumEnd": 86887.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-09",
+    "todayNet": 132.28,
+    "yesterdayNet": 142.14,
+    "consumption": -9.86,
+    "fwdAvg": 132.28,
+    "revAvg": 0,
+    "cumEnd": 86954.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-10",
+    "todayNet": 123.2,
+    "yesterdayNet": 132.28,
+    "consumption": -9.08,
+    "fwdAvg": 123.2,
+    "revAvg": 0,
+    "cumEnd": 87015.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-11",
+    "todayNet": 130.47,
+    "yesterdayNet": 123.2,
+    "consumption": 7.27,
+    "fwdAvg": 130.47,
+    "revAvg": 0,
+    "cumEnd": 87080.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-12",
+    "todayNet": 122.94,
+    "yesterdayNet": 130.47,
+    "consumption": -7.53,
+    "fwdAvg": 122.94,
+    "revAvg": 0,
+    "cumEnd": 87142.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-13",
+    "todayNet": 144.1,
+    "yesterdayNet": 122.94,
+    "consumption": 21.16,
+    "fwdAvg": 144.1,
+    "revAvg": 0,
+    "cumEnd": 87214.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-14",
+    "todayNet": 135,
+    "yesterdayNet": 144.1,
+    "consumption": -9.1,
+    "fwdAvg": 135,
+    "revAvg": 0,
+    "cumEnd": 87281.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-15",
+    "todayNet": 123.18,
+    "yesterdayNet": 135,
+    "consumption": -11.82,
+    "fwdAvg": 123.18,
+    "revAvg": 0,
+    "cumEnd": 87343.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-16",
+    "todayNet": 133.37,
+    "yesterdayNet": 123.18,
+    "consumption": 10.19,
+    "fwdAvg": 136.16,
+    "revAvg": -2.79,
+    "cumEnd": 87410.2
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-17",
+    "todayNet": 126.2,
+    "yesterdayNet": 133.37,
+    "consumption": -7.17,
+    "fwdAvg": 126.37,
+    "revAvg": -0.17,
+    "cumEnd": 87473.3
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-18",
+    "todayNet": 126.48,
+    "yesterdayNet": 126.2,
+    "consumption": 0.28,
+    "fwdAvg": 129.36,
+    "revAvg": -2.88,
+    "cumEnd": 87536.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-19",
+    "todayNet": 118.73,
+    "yesterdayNet": 126.48,
+    "consumption": -7.75,
+    "fwdAvg": 121.81,
+    "revAvg": -3.09,
+    "cumEnd": 87595.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-20",
+    "todayNet": 142.39,
+    "yesterdayNet": 118.73,
+    "consumption": 23.66,
+    "fwdAvg": 142.39,
+    "revAvg": 0,
+    "cumEnd": 87667.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-21",
+    "todayNet": 130.08,
+    "yesterdayNet": 142.39,
+    "consumption": -12.31,
+    "fwdAvg": 130.08,
+    "revAvg": 0,
+    "cumEnd": 87732.1
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-22",
+    "todayNet": 122.85,
+    "yesterdayNet": 130.08,
+    "consumption": -7.23,
+    "fwdAvg": 122.85,
+    "revAvg": 0,
+    "cumEnd": 87793.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-23",
+    "todayNet": 136.15,
+    "yesterdayNet": 122.85,
+    "consumption": 13.3,
+    "fwdAvg": 136.15,
+    "revAvg": 0,
+    "cumEnd": 87861.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-24",
+    "todayNet": 128.15,
+    "yesterdayNet": 136.15,
+    "consumption": -8,
+    "fwdAvg": 128.15,
+    "revAvg": 0,
+    "cumEnd": 87925.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-25",
+    "todayNet": 133.23,
+    "yesterdayNet": 128.15,
+    "consumption": 5.08,
+    "fwdAvg": 133.23,
+    "revAvg": 0,
+    "cumEnd": 87992.3
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-26",
+    "todayNet": 124.57,
+    "yesterdayNet": 133.23,
+    "consumption": -8.66,
+    "fwdAvg": 126.85,
+    "revAvg": -2.28,
+    "cumEnd": 88054.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-27",
+    "todayNet": 138.72,
+    "yesterdayNet": 124.57,
+    "consumption": 14.15,
+    "fwdAvg": 138.72,
+    "revAvg": 0,
+    "cumEnd": 88124
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-28",
+    "todayNet": 128.93,
+    "yesterdayNet": 138.72,
+    "consumption": -9.79,
+    "fwdAvg": 128.93,
+    "revAvg": 0,
+    "cumEnd": 88188.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-29",
+    "todayNet": 135.68,
+    "yesterdayNet": 128.93,
+    "consumption": 6.75,
+    "fwdAvg": 135.68,
+    "revAvg": 0,
+    "cumEnd": 88256.3
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-04-30",
+    "todayNet": 140.83,
+    "yesterdayNet": 135.68,
+    "consumption": 5.15,
+    "fwdAvg": 140.83,
+    "revAvg": 0,
+    "cumEnd": 88326.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-01",
+    "todayNet": 136.63,
+    "yesterdayNet": 140.83,
+    "consumption": -4.2,
+    "fwdAvg": 138.69,
+    "revAvg": -2.07,
+    "cumEnd": 88395
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-02",
+    "todayNet": 139.85,
+    "yesterdayNet": 136.63,
+    "consumption": 3.22,
+    "fwdAvg": 139.85,
+    "revAvg": 0,
+    "cumEnd": 88464.9
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-03",
+    "todayNet": 136.48,
+    "yesterdayNet": 139.85,
+    "consumption": -3.37,
+    "fwdAvg": 136.48,
+    "revAvg": 0,
+    "cumEnd": 88533.2
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-04",
+    "todayNet": 126.42,
+    "yesterdayNet": 136.48,
+    "consumption": -10.06,
+    "fwdAvg": 126.42,
+    "revAvg": 0,
+    "cumEnd": 88596.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-05",
+    "todayNet": 138.35,
+    "yesterdayNet": 126.42,
+    "consumption": 11.93,
+    "fwdAvg": 138.35,
+    "revAvg": 0,
+    "cumEnd": 88665.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-06",
+    "todayNet": 125.9,
+    "yesterdayNet": 138.35,
+    "consumption": -12.45,
+    "fwdAvg": 125.9,
+    "revAvg": 0,
+    "cumEnd": 88728.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-07",
+    "todayNet": 133.5,
+    "yesterdayNet": 125.9,
+    "consumption": 7.6,
+    "fwdAvg": 133.5,
+    "revAvg": 0,
+    "cumEnd": 88795.3
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-08",
+    "todayNet": 126.46,
+    "yesterdayNet": 133.5,
+    "consumption": -7.04,
+    "fwdAvg": 126.46,
+    "revAvg": 0,
+    "cumEnd": 88858.5
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-09",
+    "todayNet": 134.22,
+    "yesterdayNet": 126.46,
+    "consumption": 7.76,
+    "fwdAvg": 134.22,
+    "revAvg": 0,
+    "cumEnd": 88925.6
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-10",
+    "todayNet": 137.66,
+    "yesterdayNet": 134.22,
+    "consumption": 3.44,
+    "fwdAvg": 137.66,
+    "revAvg": 0,
+    "cumEnd": 88994.4
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-11",
+    "todayNet": 120.8,
+    "yesterdayNet": 137.66,
+    "consumption": -16.86,
+    "fwdAvg": 120.8,
+    "revAvg": 0,
+    "cumEnd": 89054.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-12",
+    "todayNet": 127.67,
+    "yesterdayNet": 120.8,
+    "consumption": 6.87,
+    "fwdAvg": 127.67,
+    "revAvg": 0,
+    "cumEnd": 89118.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-13",
+    "todayNet": 130.32,
+    "yesterdayNet": 127.67,
+    "consumption": 2.65,
+    "fwdAvg": 133.66,
+    "revAvg": -3.35,
+    "cumEnd": 89183.8
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-14",
+    "todayNet": 135.65,
+    "yesterdayNet": 130.32,
+    "consumption": 5.33,
+    "fwdAvg": 135.65,
+    "revAvg": 0,
+    "cumEnd": 89251.7
+  },
+  {
+    "meterId": "FM-09",
+    "date": "2026-05-15",
+    "todayNet": 126.9,
+    "yesterdayNet": 135.65,
+    "consumption": -8.75,
+    "fwdAvg": 128.58,
+    "revAvg": -1.68,
+    "cumEnd": 89315.1
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "username": "viewer",
+    "password": "$2b$10$zhzx8rQQmTumd4f9hC2Qjepo0Gc2TOhBSudPWjDKM0HI1xXZ0KAJK",
+    "role": "Viewer",
+    "name": "Viewer User",
+    "email": "viewer@plant.com",
+    "dept": "Operations",
+    "active": true,
+    "created": "2026-05-15T03:03:40.201Z",
+    "lastLogin": null
+  },
+  {
+    "id": 2,
+    "username": "engineer",
+    "password": "$2b$10$Cc4S5s3xeBruoCbGufVL/emMfnSEqPXpJCySuKdE03TrHMSOrcpqS",
+    "role": "Maintenance",
+    "name": "Eng. Ramesh Kumar",
+    "email": "eng@plant.com",
+    "dept": "Engineering",
+    "active": true,
+    "created": "2026-05-15T03:03:40.201Z",
+    "lastLogin": null
+  },
+  {
+    "id": 3,
+    "username": "admin",
+    "password": "$2b$10$9/66tzN453a6wRfTjIlJweZ1W.eWcG66eAqArUPn1u5jJM0l54pwy",
+    "role": "Admin",
+    "name": "Administrator",
+    "email": "admin@plant.com",
+    "dept": "Management",
+    "active": true,
+    "created": "2026-05-15T03:03:40.201Z",
+    "lastLogin": null
+  }
+]
